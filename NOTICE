@@ -1,157 +1,181 @@
-Nyq — Third-Party Software Notices
-=====================================
+Nyq — Licence & Third-Party Software Notices
+============================================
 
-Nyq is an offline audio player. It uses the following open-source components.
-No GPL-licensed code or proprietary third-party code/assets are included.
+Nyq Licence (Freeware)
+----------------------
+Nyq is free to download and use.
+Copyright 2026 aannaanndag. All rights reserved.
+You may share the unmodified APK files published in the Nyq release repository.
+Nyq is provided "as is", without warranty of any kind.
+Third-party open-source components retain their respective licences below.
+
+
+Third-Party Components
+----------------------
 
 1. libusb (LGPL-2.1, dynamically linked)
-   Directory: usb-audio/third_party/libusb/
    Commit: bdd707909c2c897b8b70aa1fe3b10fb280cd75c6
-   Used in :usb-audio (Milestone M2+) as a dynamically linked shared library
-   (libusb1.0.so).
-   License: GNU Lesser General Public License v2.1 (LGPL-2.1).
+   Used as a dynamically linked shared library (libusb1.0.so).
+   Licence: GNU Lesser General Public License v2.1 (LGPL-2.1).
    Source: https://github.com/libusb/libusb
    LGPL Relinking Notice: Because libusb is dynamically linked, users may modify
    and relink libusb against their own compatible build of libusb1.0.so and
-   replace the shared library in accordance with LGPL-2.1 Section 6. Corresponding
-   libusb source code is provided or made available alongside Nyq distributions.
+   replace the shared library in accordance with LGPL-2.1 Section 6.
+   The libusb source used to build each release is attached to that release as
+   libusb-source-<commit>.zip.
 
-2. TagLib (Not linked in current APK)
-   Note: `:library` currently extracts tags and artwork using Nyq's own pure-Kotlin
-   `AudioTagParser` plus Android's `MediaMetadataRetriever` without bundling TagLib native binaries.
-
-3. dr_libs (Public Domain / MIT-0)
-   Files: audio-core/third_party/dr_libs/dr_wav.h, dr_flac.h, dr_mp3.h
-   Commit: dfbebc36e7a17a0f9511798c1bd77d96f0e74413 (dr_mp3.h fetched 2026-12-06)
+2. dr_libs (Public Domain / MIT-0)
+   Files: dr_wav.h, dr_flac.h, dr_mp3.h
+   Commit: dfbebc36e7a17a0f9511798c1bd77d96f0e74413
    Author: David Reid (mackron)
-   License: Public Domain (Unlicense) or MIT-0.
+   Licence: Public Domain (Unlicense) or MIT-0.
    Source: https://github.com/mackron/dr_libs
 
-4. r8brain-free-src (MIT License)
-   Directory: audio-core/third_party/r8brain-free-src/
+3. r8brain-free-src (MIT Licence)
    Commit: 5792291ad66b04e87fd61a3d92606214632c6cfc
    Copyright (c) 2013-2026 Aleksey Vaneev
-   License: MIT License (see audio-core/third_party/r8brain-free-src/LICENSE).
+   Licence: MIT Licence.
    Source: https://github.com/avaneev/r8brain-free-src
 
-5. Apple ALAC (Apache License 2.0)
-   Directory: audio-core/third_party/alac/
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+4. Apple ALAC Decoder (Apache Licence 2.0)
    Commit: c38887c5c5e64a4b31108733bd79ca9b2496d987
    Copyright (c) 2011 Apple Inc.
-   License: Apache License 2.0 (see audio-core/third_party/alac/LICENSE).
+   Licence: Apache Licence 2.0.
    Source: https://github.com/macosforge/alac
 
-6. Oboe (Apache License 2.0 — design reference; `:system-output` currently uses Android `AudioTrack` directly).
+5. AndroidX, Jetpack Compose & Jetpack Media3 (Apache Licence 2.0)
+   Used for app UI, document access, lifecycle, and Media3 session playback.
+   Licence: Apache Licence 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
 
-7. AndroidX & Jetpack Media3 (Apache License 2.0)
-   Used in :app, :library, :system-output (androidx.core, Jetpack Compose, Media3 Session).
-   License: Apache License 2.0.
+6. Kotlin Standard Library & kotlinx.coroutines (Apache Licence 2.0)
+   Copyright JetBrains s.r.o. and contributors.
+   Licence: Apache Licence 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+7. LLVM libc++ (libc++_shared.so)
+   Copyright (c) LLVM Project.
+   Licence: Apache Licence v2.0 with LLVM Exceptions
+   (https://llvm.org/LICENSE.txt).
 
 8. Inter Font Family (SIL Open Font License 1.1)
-   Bundled in :app (`app/src/main/res/font/inter_variable.ttf`).
+   Bundled font: inter_variable.ttf.
    Copyright 2020 The Inter Project Authors.
-   License: SIL Open Font License 1.1 (OFL-1.1).
+   Licence: SIL Open Font License 1.1 (full text below).
 
 9. Google Sans Flex Font Family (SIL Open Font License 1.1)
-   Bundled in :app (`app/src/main/res/font/google_sans_flex.ttf`).
+   Bundled font: google_sans_flex.ttf.
    Copyright 2024 Google LLC.
-   License: SIL Open Font License 1.1 (OFL-1.1).
+   Licence: SIL Open Font License 1.1 (full text below).
 
 10. Plus Jakarta Sans Font Family (SIL Open Font License 1.1)
-   Bundled in :app (`app/src/main/res/font/plus_jakarta_sans.ttf`, variable wght axis;
-   original in third_party/fonts/). Default UI font.
-   Full licence text follows (third_party/fonts/OFL.txt).
+   Bundled font: plus_jakarta_sans.ttf (default UI font).
+   Copyright 2020 The Plus Jakarta Sans Project Authors
+   (https://github.com/tokotype/PlusJakartaSans).
 
-   Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
-   
    This Font Software is licensed under the SIL Open Font License, Version 1.1.
    This license is copied below, and is also available with a FAQ at:
    http://scripts.sil.org/OFL
-   
-   
+
+
    -----------------------------------------------------------
    SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
    -----------------------------------------------------------
-   
+
    PREAMBLE
    The goals of the Open Font License (OFL) are to stimulate worldwide
    development of collaborative font projects, to support the font creation
    efforts of academic and linguistic communities, and to provide a free and
    open framework in which fonts may be shared and improved in partnership
    with others.
-   
+
    The OFL allows the licensed fonts to be used, studied, modified and
    redistributed freely as long as they are not sold by themselves. The
-   fonts, including any derivative works, can be bundled, embedded, 
+   fonts, including any derivative works, can be bundled, embedded,
    redistributed and/or sold with any software provided that any reserved
    names are not used by derivative works. The fonts and derivatives,
    however, cannot be released under any other type of license. The
    requirement for fonts to remain under this license does not apply
    to any document created using the fonts or their derivatives.
-   
+
    DEFINITIONS
    "Font Software" refers to the set of files released by the Copyright
    Holder(s) under this license and clearly marked as such. This may
    include source files, build scripts and documentation.
-   
+
    "Reserved Font Name" refers to any names specified as such after the
    copyright statement(s).
-   
+
    "Original Version" refers to the collection of Font Software components as
    distributed by the Copyright Holder(s).
-   
+
    "Modified Version" refers to any derivative made by adding to, deleting,
    or substituting -- in part or in whole -- any of the components of the
    Original Version, by changing formats or by porting the Font Software to a
    new environment.
-   
+
    "Author" refers to any designer, engineer, programmer, technical
    writer or other person who contributed to the Font Software.
-   
+
    PERMISSION & CONDITIONS
    Permission is hereby granted, free of charge, to any person obtaining
-   a copy of the Font Software, to use, study, copy, merge, embed, modify,
-   redistribute, and sell modified and unmodified copies of the Font
-   Software, subject to the following conditions:
-   
+   a copy of the Font Software, to use, study, copy, merge, publish,
+   distribute, sublicense, and/or sell modified and unmodified copies of the
+   Font Software, subject to the following conditions:
+
    1) Neither the Font Software nor any of its individual components,
    in Original or Modified Versions, may be sold by itself.
-   
+
    2) Original or Modified Versions of the Font Software may be bundled,
    redistributed and/or sold with any software, provided that each copy
    contains the above copyright notice and this license. These can be
    included either as stand-alone text files, human-readable headers or
    in the appropriate machine-readable metadata fields within text or
    binary files as long as those fields can be easily viewed by the user.
-   
+
    3) No Modified Version of the Font Software may use the Reserved Font
    Name(s) unless explicit written permission is granted by the corresponding
    Copyright Holder. This restriction only applies to the primary font name as
    presented to the users.
-   
+
    4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
    Software shall not be used to promote, endorse or advertise any
    Modified Version, except to acknowledge the contribution(s) of the
    Copyright Holder(s) and the Author(s) or with their explicit written
    permission.
-   
+
    5) The Font Software, modified or unmodified, in part or in whole,
    must be distributed entirely under this license, and must not be
    distributed under any other license. The requirement for fonts to
    remain under this license does not apply to any document created
    using the Font Software.
-   
+
    TERMINATION
    This license becomes null and void if any of the above conditions are
    not met.
-   
+
    DISCLAIMER
    THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
    OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
-   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
-   INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
-   DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
-   FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
-   OTHER DEALINGS IN THE FONT SOFTWARE.
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.

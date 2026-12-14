@@ -27,8 +27,14 @@ body:
     attributes:
       label: Nyq version
       description: Found in Nyq > Settings > About
-      placeholder: 1.0.0-beta.1 (17)
-      value: 1.0.0-beta.1 (17)
+      placeholder: e.g. 1.0.0-beta.2 (18)
+    validations:
+      required: true
+  - type: input
+    id: dac_or_headphones
+    attributes:
+      label: USB DAC or headphones
+      placeholder: None (phone output), or e.g. Khadas Tone2 Pro
     validations:
       required: true
   - type: dropdown
@@ -97,6 +103,6 @@ body:
     id: setup
     attributes:
       label: Audio setup (optional)
-      description: USB DAC or headphones used, source (this phone or SMB), library size, file formats.
+      description: Source (this phone or SMB), library size, file formats.
     validations:
       required: false

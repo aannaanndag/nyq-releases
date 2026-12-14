@@ -1,11 +1,11 @@
-# Nyq Releases
+# Nyq
+
+An offline music player for Android that sends your files to a USB DAC untouched (bit-perfect), plays DSD, and can upsample PCM to DSD.
 
 ![Android 7.0+ arm64](https://img.shields.io/badge/Android-7.0%2B%20(arm64)-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Offline-Only](https://img.shields.io/badge/network-Offline--Only-555555?style=flat-square)
-[![Latest Beta](https://img.shields.io/badge/beta-v1.0.0--beta.1-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.1)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
-
-Official binary releases and beta builds for **Nyq** (`com.nyq.player`), an offline-only Android local music player featuring an exclusive USB DAC audio engine, bit-perfect PCM, native DSD over DoP, and real-time PCM-to-DSD64/DSD128 upsampling.
+![Offline only](https://img.shields.io/badge/network-offline%20only-555555?style=flat-square)
+[![Latest beta](https://img.shields.io/badge/beta-v1.0.0--beta.2-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.2)
+[![Licence: freeware](https://img.shields.io/badge/licence-freeware-blue?style=flat-square)](LICENSE)
 
 <table>
   <tr>
@@ -16,27 +16,71 @@ Official binary releases and beta builds for **Nyq** (`com.nyq.player`), an offl
   </tr>
 </table>
 
-## Downloads
+## Features
+
+- **Exclusive USB DAC access with a safe start level:** Pauses safely before routing audio to an unclaimed USB DAC, with configurable start and maximum dB levels.
+- **Bit-perfect PCM and native DSD (DoP):** Plays FLAC, WAV, ALAC, AIFF, MP3, and native DSD (DSF/DFF) over DoP v1.1 directly to compatible USB DACs.
+- **PCM to DSD64 / DSD128 upsampling:** Real-time sigma-delta upsampling with selectable modulator order, oversampling filter, and buffer-ahead control, plus Remaster PCM upsampling.
+- **Transparent Signal path:** Shows every step from source file to output and tells you plainly whenever audio is resampled or no longer bit-perfect.
+- **Parametric and graphic EQ, plus crossfeed:** 10-band graphic EQ, interactive parametric response graph editor, per-DAC presets, and headphone crossfeed with A/B comparison.
+- **Live LUFS loudness and meters:** Real-time momentary/short-term LUFS, True Peak (`dBTP`), stereo VU bars, and 24-band spectrum analyser.
+- **Offline library, stats, and share cards:** Fast search, format badges, favourites, playlists, listening statistics, backup/restore, and Story/Square/Minimal share cards.
+
+## Privacy
+
+Nyq has no internet permission. It collects nothing and sends nothing.
+
+## Download
 
 | Channel | Version | Downloads |
 | :--- | :--- | :--- |
-| **Latest (Stable)** | *Coming soon* | `v1.0.0` is not yet released — will resolve via [Releases → Latest](https://github.com/aannaanndag/nyq-releases/releases/latest) |
-| **Beta (Pre-release)** | **[v1.0.0-beta.1](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.1)** (`versionCode 17`) | [nyq-1.0.0-beta.1-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.1/nyq-1.0.0-beta.1-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.1/SHA256SUMS.txt) |
+| **Beta (Pre-release)** | **[v1.0.0-beta.2](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.2)** (`versionCode 18`) | [nyq-1.0.0-beta.2-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/nyq-1.0.0-beta.2-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/libusb-source-bdd7079.zip) |
 
-## Install & Upgrade
+## Install
 
-- Requires **Android 7.0 or later (`arm64`)**; the app declares **no internet permission**.
-- Download `nyq-1.0.0-beta.1-release.apk`, open it on your device, and allow *Install unknown apps* if prompted.
-- Installs over earlier Nyq `1.0.0` builds while keeping your library, queue, and settings.
-- **Signing note:** Current beta builds are signed with the local debug signing key. Once the final release signing key ships, a one-time uninstall and reinstall will be required.
+- Requires **Android 7.0 or later**.
+- **arm64 only:** 32-bit (`armeabi-v7a`) phones and music players are not supported.
+- Download `nyq-1.0.0-beta.2-release.apk`, open it on your device, and allow *Install unknown apps* if prompted.
 
-## Verify APK
+## Upgrading from beta.1
 
-Download both the APK and `SHA256SUMS.txt` from the release, then run:
+`1.0.0-beta.2` switches from the temporary test key used in `1.0.0-beta.1` to the final signing key, so this upgrade requires one uninstall:
+
+1. In your current Nyq: **Settings > Backup > Export backup** (save it outside the app, for example to `Downloads`).
+2. Uninstall Nyq (and Nyq Link if you have it).
+3. Install `nyq-1.0.0-beta.2-release.apk`.
+4. Open **Settings > Library > Add folder** to add your music folders again and let the scan finish, then go to **Settings > Backup > Import backup** to restore.
+5. This is the last reinstall: later versions install over beta.2.
+
+Backup restores your playlists, custom smart playlists, favourites, play counts, listening history, hidden-track rules, custom EQ presets, DAC/headphone profiles (without volume levels), per-track polarity settings, loudness scan results, and appearance/library preferences. Your music files, folders, and USB permissions stay out of the backup and come back via step 4.
+
+## Verify
+
+Check file integrity against `SHA256SUMS.txt`:
 
 ```bash
 sha256sum -c SHA256SUMS.txt
 ```
+
+Verify the APK signing certificate:
+
+```bash
+apksigner verify --print-certs nyq-1.0.0-beta.2-release.apk
+```
+
+Expected SHA-256 certificate fingerprint:
+
+```
+38:4C:BE:B5:2A:FB:D9:13:34:F0:DC:81:88:76:DB:67:C4:4C:A0:57:BA:A9:19:CD:F2:2A:5D:A0:1B:49:52:3C
+```
+
+<!-- user: check this list -->
+## Tested on
+
+- **Phones & tablets:** Huawei Mate 30, Huawei MatePad Pro (HarmonyOS 4.2), Astell&Kern Activo P1
+- **USB DACs:** Khadas Tone2 Pro, Questyle M15
+
+Other devices are untested: reports welcome.
 
 ## Screenshots
 
@@ -117,13 +161,14 @@ sha256sum -c SHA256SUMS.txt
 
 </details>
 
-## Feedback & Bug Reports
+## Feedback
 
-Please check [BETA.md](BETA.md) for what to test and known issues, and submit problems using [Issues](https://github.com/aannaanndag/nyq-releases/issues/new/choose). For audio, USB DAC, or crash issues, include the copied text from **Settings → About → Diagnostics**.
+- **Bug reports:** Open a report via [GitHub Issues](https://github.com/aannaanndag/nyq-releases/issues/new/choose). For audio, USB DAC, or crash problems, include the text from **Settings > About > Diagnostics for support**.
+- **Questions and ideas:** Use [GitHub Discussions](https://github.com/aannaanndag/nyq-releases/discussions).
 
-## Docs & Notices
+## Docs and notices
 
-- [BETA.md](BETA.md) — Beta test guide and known issues
-- [CHANGELOG.md](CHANGELOG.md) — Full changelog
-- [NOTICE](NOTICE) — Third-party open-source attributions & LGPL-2.1 `libusb` notice
-- [LICENSE](LICENSE) — MIT License
+- [BETA.md](BETA.md) — Beta guide, upgrade steps, and known issues
+- [CHANGELOG.md](CHANGELOG.md) — Release history
+- [NOTICE](NOTICE) — Third-party open-source licences and `libusb` notice
+- [LICENSE](LICENSE) — Nyq freeware licence

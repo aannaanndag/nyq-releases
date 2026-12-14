@@ -1,0 +1,5 @@
+*.jks
+*.keystore
+keystore.properties
+.nyq-signing/
+.DS_Store
