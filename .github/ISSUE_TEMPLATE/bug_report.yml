@@ -1,0 +1,102 @@
+name: Bug report (Beta)
+description: Report a problem in Nyq (playback, USB DAC, library, layout, crash)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue per problem. See [BETA.md](../../blob/main/BETA.md) for known issues and test notes.
+  - type: input
+    id: device
+    attributes:
+      label: Phone or tablet model
+      placeholder: e.g. Huawei Mate 30, MatePad Pro 12.2"
+    validations:
+      required: true
+  - type: input
+    id: android_version
+    attributes:
+      label: Android version
+      description: Found in device Settings > About phone
+      placeholder: e.g. Android 14
+    validations:
+      required: true
+  - type: input
+    id: nyq_version
+    attributes:
+      label: Nyq version
+      description: Found in Nyq > Settings > About
+      placeholder: 1.0.0-beta.1 (17)
+      value: 1.0.0-beta.1 (17)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - Sound or playback
+        - Crash or freeze
+        - Layout or looks
+        - Library or scan
+        - USB DAC
+        - Upgrade lost my data
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad is it?
+      options:
+        - Dangerous (loud sound, lost data)
+        - Stops me using Nyq
+        - Annoying
+        - Small
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, step by step?
+      placeholder: 1. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this happen?
+      options:
+        - Once
+        - Sometimes
+        - Every time
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics text (optional)
+      description: For sound, USB, crash, or freeze problems, copy from Settings > About > Diagnostics > Copy.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: setup
+    attributes:
+      label: Audio setup (optional)
+      description: USB DAC or headphones used, source (this phone or SMB), library size, file formats.
+    validations:
+      required: false
