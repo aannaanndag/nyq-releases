@@ -1,88 +1,141 @@
 # Nyq
 
-An offline music player for Android that sends your files to a USB DAC untouched (bit-perfect), plays DSD, and can upsample PCM to DSD.
+A local-first, bit-perfect Hi-Res music player for **Android** and **Desktop (Windows / macOS)**. Sends your files to a DAC untouched, plays DSD, and can upsample PCM to DSD in real time.
 
 ![Android 7.0+ arm64](https://img.shields.io/badge/Android-7.0%2B%20(arm64)-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Offline only](https://img.shields.io/badge/network-offline%20only-555555?style=flat-square)
-[![Latest beta](https://img.shields.io/badge/beta-v1.0.0--beta.2-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.2)
+![Windows 10/11 x64](https://img.shields.io/badge/Windows-10%2F11%20(x64)-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Offline first](https://img.shields.io/badge/network-offline%20first-555555?style=flat-square)
+[![Latest Android beta](https://img.shields.io/badge/android-v1.0.0--beta.2-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.2)
 [![Licence: freeware](https://img.shields.io/badge/licence-freeware-blue?style=flat-square)](LICENSE)
 
-<table>
-  <tr>
-    <td align="center"><img src="screenshots/01-home-and-library/01-home.jpg" width="205" alt="Home" /><br /><sub><b>Home</b></sub></td>
-    <td align="center"><img src="screenshots/01-home-and-library/02-library-albums.jpg" width="205" alt="Library" /><br /><sub><b>Library</b></sub></td>
-    <td align="center"><img src="screenshots/02-now-playing/01-now-playing-usb-dsd128.jpg" width="205" alt="Now Playing (USB Direct DSD128)" /><br /><sub><b>Now Playing (DSD128)</b></sub></td>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/01-signal-path-usb-dsd128.jpg" width="205" alt="Signal Path (Tone2 Pro)" /><br /><sub><b>Signal Path (USB DAC)</b></sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="screenshots/desktop/00-hero-desktop-and-android.png" alt="Nyq Desktop and Android" width="900" />
+</p>
 
 ## Features
 
-- **Exclusive USB DAC access with a safe start level:** Pauses safely before routing audio to an unclaimed USB DAC, with configurable start and maximum dB levels.
-- **Bit-perfect PCM and native DSD (DoP):** Plays FLAC, WAV, ALAC, AIFF, MP3, and native DSD (DSF/DFF) over DoP v1.1 directly to compatible USB DACs.
-- **PCM to DSD64 / DSD128 upsampling:** Real-time sigma-delta upsampling with selectable modulator order, oversampling filter, and buffer-ahead control, plus Remaster PCM upsampling.
-- **Transparent Signal path:** Shows every step from source file to output and tells you plainly whenever audio is resampled or no longer bit-perfect.
-- **Parametric and graphic EQ, plus crossfeed:** 10-band graphic EQ, interactive parametric response graph editor, per-DAC presets, and headphone crossfeed with A/B comparison.
-- **Live LUFS loudness and meters:** Real-time momentary/short-term LUFS, True Peak (`dBTP`), stereo VU bars, and 24-band spectrum analyser.
-- **Offline library, stats, and share cards:** Fast search, format badges, favourites, playlists, listening statistics, backup/restore, and Story/Square/Minimal share cards.
+### Shared
+- **Hearing safety first:** Safe start level (−48 dB) on unconfirmed DACs without hardware volume control, per-DAC volume policies, and confirmation before full-scale native DSD or 0.0 dB.
+- **Bit-perfect PCM & native DSD:** Plays FLAC, WAV, AIFF, ALAC, MP3, AAC, Ogg Vorbis, Opus, and DSF/DFF (native DSD or DoP v1.1).
+- **Real-time PCM → DSD upsampling:** Selectable modulator order, oversampling filter, and live CPU speed check.
+- **Transparent Signal Path:** Shows every processing stage from file to DAC and states plainly whenever output is not bit-perfect.
+- **Parametric & Graphic EQ, Crossfeed, Polarity & Loudness:** 10-band Graphic EQ, interactive Parametric EQ, Bauer (bs2b) headphone crossfeed, absolute polarity, and BS.1770-4 loudness levelling.
+- **Live Metering:** Analogue-style VU dials, L/R peak/RMS bars, stereo balance, spectrum analyser, and LUFS / True Peak history.
+
+### Desktop (Windows 10/11; macOS planned)
+- **64-bit ASIO & WASAPI Exclusive:** Native DSD64–DSD512 (ASIO) and polled exclusive PCM/DoP (WASAPI) with unplugged-DAC detection and configurable auto-release.
+- **Smooth large libraries:** Thumbnail protocol (`nyq-art`), windowed paging, and strict virtualisation tested smoothly up to 50,000 tracks.
+- **Precise volume popover:** Vertical dB slider (`0.5 / 1 / 3 dB` steps), per-DAC ceiling (`Never louder than`), TPDF dither below 0 dB, and bit-perfect bypass at 0.0 dB.
+- **Now Playing, Lyrics & Mini Player:** Karaoke line fill, font/size picker (`Aa`), optional offline Japanese romaji build, touchpad swipe open/close, and always-on-top Mini Player.
+- **Offline by default, optional online lookup:** Asks before any single lookup (LRCLIB lyrics, MusicBrainz / Cover Art Archive covers) and supports saving in Nyq, next to music, or inside tags with audio-checksum verification and 30-day undo.
+- **Grouped Tracks & Maintenance:** `Group by album` with sticky headers, tag editor, duplicate finder, hide rules, scan diagnostics, and Memory Basic mode.
+
+### Android
+- **Exclusive USB DAC access:** Pauses safely before routing audio to an unclaimed USB DAC, with Remaster PCM upsampling and configurable DSD buffer ahead.
+- **Offline library, stats & share cards:** Fast search, format badges, favourites, playlists, listening stats, backup/restore, and Story/Square/Minimal share cards.
+
+## What "bit-perfect" means in Nyq
+
+Nyq reports what actually reaches your DAC, never marketing labels:
+
+- **Having an upsampler does not make playback non-bit-perfect.** Upsampling, EQ, crossfeed, loudness levelling, polarity inversion, and balance are all **off by default**. With exclusive DAC access and volume bypassed (`0.0 dB` or controlled on the DAC), Nyq sends the original decoded file samples untouched — and shows **Bit-perfect**.
+- **PCM → DSD upsampling is not claimed as bit-perfect or as a native DSD recording.** Turning it on immediately flips the Signal Path to **Not bit-perfect** and says: *"Upsampled on purpose: bit-perfect is off while DSD upsampling is on."* The DAC receives a real-time sigma-delta 1-bit DSD stream (native DSD or DoP v1.1) synthesized from your PCM file. That is optional DSP, not original DSD mastering.
+- **Native DSD files (`DSF` / `DFF`) are sent untouched** as native DSD (ASIO) or DoP v1.1 when the DAC supports it — no PCM conversion and no digital volume scaling.
+- **How Nyq Halo "bit-perfect" works:** Halo is a separate capture utility, not a file player. It receives audio through Android's playback capture stream (after another app has already decoded or mixed it), not directly from a file on disk. In Halo's Bit-perfect mode, Halo skips its own EQ, DSP, and volume scaling and packs the **exact captured integer PCM samples** straight to the USB DAC without adding resampling or alteration. It does not claim to undo anything Android or the source app did before capture.
 
 ## Privacy
 
-Nyq has no internet permission. It collects nothing and sends nothing.
+- **Android:** No internet permission. It collects nothing and sends nothing.
+- **Desktop:** Offline unless you explicitly go online to find lyrics or covers (always asks first unless disabled or in a timed online window). Optional LAN **Nyq Link** is off by default. Zero accounts and zero tracking.
 
 ## Download
 
-| Channel | Version | Downloads |
+| Platform | Version | Downloads |
 | :--- | :--- | :--- |
-| **Beta (Pre-release)** | **[v1.0.0-beta.2](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.2)** (`versionCode 18`) | [nyq-1.0.0-beta.2-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/nyq-1.0.0-beta.2-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/libusb-source-bdd7079.zip) |
+| **Android (Beta)** | **[v1.0.0-beta.2](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.2)** (`versionCode 18`) | [nyq-1.0.0-beta.2-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/nyq-1.0.0-beta.2-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/libusb-source-bdd7079.zip) |
+| **Windows (x64)** | **v1.1.0 (build 4)** *(draft — attach assets when publishing)* | `Nyq-1.1.0-windows-x64-setup.exe` (`6.12 MB`) · `Nyq-1.1.0-windows-x64.zip` (`7.83 MB`) |
+| **Windows (x64 + Romaji)** | **v1.1.0 (build 4)** *(draft — attach assets when publishing)* | `Nyq-1.1.0-windows-x64-romaji-setup.exe` (`13.07 MB`) · `Nyq-1.1.0-windows-x64-romaji.zip` (`17.98 MB`) |
 
-## Install
+> **Which Windows download?** Choose the standard build (`Nyq-1.1.0-windows-x64`) for the smallest download, or the **romaji** build if you want offline Japanese lyrics romanisation (bundled IPADIC dictionary). Both share the same app ID and data folder, so switching keeps your library and settings.
 
-- Requires **Android 7.0 or later**.
-- **arm64 only:** 32-bit (`armeabi-v7a`) phones and music players are not supported.
-- Download `nyq-1.0.0-beta.2-release.apk`, open it on your device, and allow *Install unknown apps* if prompted.
+## Desktop Screenshots (Windows 10/11)
 
-## Upgrading from beta.1
+<p align="center">
+  <img src="screenshots/desktop/00-hero-desktop.png" alt="Nyq Desktop Meters" width="840" />
+</p>
 
-`1.0.0-beta.2` switches from the temporary test key used in `1.0.0-beta.1` to the final signing key, so this upgrade requires one uninstall:
+<details>
+<summary>Home &amp; Library (6 screenshots)</summary>
 
-1. In your current Nyq: **Settings > Backup > Export backup** (save it outside the app, for example to `Downloads`).
-2. Uninstall Nyq (and Nyq Link if you have it).
-3. Install `nyq-1.0.0-beta.2-release.apk`.
-4. Open **Settings > Library > Add folder** to add your music folders again and let the scan finish, then go to **Settings > Backup > Import backup** to restore.
-5. This is the last reinstall: later versions install over beta.2.
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/01-home-and-library/01-home-dark.png" width="410" alt="Desktop Home Dark" /><br /><sub><b>Home (Dark)</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/01-home-and-library/01-home-light.png" width="410" alt="Desktop Home Light" /><br /><sub><b>Home (Light)</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/01-home-and-library/02-albums-grid-dark.png" width="410" alt="Desktop Albums Grid" /><br /><sub><b>Albums Grid</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/01-home-and-library/03-tracks-grouped-dark.png" width="410" alt="Desktop Tracks Grouped by Album" /><br /><sub><b>Tracks (Grouped by album)</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/01-home-and-library/04-tracks-sort-menu-dark.png" width="410" alt="Desktop Tracks Sort Menu" /><br /><sub><b>Tracks Sort Popover</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/01-home-and-library/05-listening-stats-dark.png" width="410" alt="Desktop Listening Stats" /><br /><sub><b>Listening Stats</b></sub></td>
+  </tr>
+</table>
 
-Backup restores your playlists, custom smart playlists, favourites, play counts, listening history, hidden-track rules, custom EQ presets, DAC/headphone profiles (without volume levels), per-track polarity settings, loudness scan results, and appearance/library preferences. Your music files, folders, and USB permissions stay out of the backup and come back via step 4.
+</details>
 
-## Verify
+<details>
+<summary>Now Playing, Lyrics &amp; Mini Player (5 screenshots)</summary>
 
-Check file integrity against `SHA256SUMS.txt`:
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/02-now-playing/01-now-playing-cover-dark.png" width="410" alt="Desktop Now Playing Cover" /><br /><sub><b>Cover View (Playing)</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/02-now-playing/03-now-playing-cover-paused-dark.png" width="410" alt="Desktop Now Playing Cover Paused" /><br /><sub><b>Cover View (Paused — dimmed &amp; scaled)</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/02-now-playing/02-now-playing-lyrics-dark.png" width="410" alt="Desktop Lyrics Dark" /><br /><sub><b>Lyrics View (Dark)</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/02-now-playing/02-now-playing-lyrics-light.png" width="410" alt="Desktop Lyrics Light" /><br /><sub><b>Lyrics View (Light)</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="screenshots/desktop/02-now-playing/04-mini-player-dark.png" width="360" alt="Desktop Mini Player" /><br /><sub><b>Mini Player</b></sub></td>
+  </tr>
+</table>
 
-```bash
-sha256sum -c SHA256SUMS.txt
-```
+</details>
 
-Verify the APK signing certificate:
+<details>
+<summary>Audio Engine, Output, EQ &amp; Volume (4 screenshots)</summary>
 
-```bash
-apksigner verify --print-certs nyq-1.0.0-beta.2-release.apk
-```
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/03-audio-engine-and-meters/01-output-signal-path-dark.png" width="410" alt="Desktop Output Signal Path" /><br /><sub><b>Output &amp; Signal Path</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/03-audio-engine-and-meters/02-meters-full-dark.png" width="410" alt="Desktop Full Meters" /><br /><sub><b>VU Meters, Spectrum &amp; Loudness</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/03-audio-engine-and-meters/03-eq-studio-dark.png" width="410" alt="Desktop EQ Studio" /><br /><sub><b>Dual EQ Studio</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/03-audio-engine-and-meters/04-precise-volume-popover-dark.png" width="410" alt="Desktop Precise Volume Popover" /><br /><sub><b>Precise Volume Popover</b></sub></td>
+  </tr>
+</table>
 
-Expected SHA-256 certificate fingerprint:
+</details>
 
-```
-38:4C:BE:B5:2A:FB:D9:13:34:F0:DC:81:88:76:DB:67:C4:4C:A0:57:BA:A9:19:CD:F2:2A:5D:A0:1B:49:52:3C
-```
+<details>
+<summary>Settings (4 screenshots)</summary>
 
-<!-- user: check this list -->
-## Tested on
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/04-dac-and-settings/01-settings-online-dark.png" width="410" alt="Desktop Settings Online" /><br /><sub><b>Online &amp; Tag Writing</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/04-dac-and-settings/02-settings-memory-dark.png" width="410" alt="Desktop Settings Memory" /><br /><sub><b>Memory Mode</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/desktop/04-dac-and-settings/03-settings-playback-dark.png" width="410" alt="Desktop Settings Playback" /><br /><sub><b>Playback</b></sub></td>
+    <td align="center"><img src="screenshots/desktop/04-dac-and-settings/04-settings-library-dark.png" width="410" alt="Desktop Settings Library" /><br /><sub><b>Library &amp; Tag Undo</b></sub></td>
+  </tr>
+</table>
 
-- **Phones & tablets:** Huawei Mate 30, Huawei MatePad Pro (HarmonyOS 4.2), Astell&Kern Activo P1
-- **USB DACs:** Khadas Tone2 Pro, Questyle M15
+</details>
 
-Other devices are untested: reports welcome.
-
-## Screenshots
+## Android Screenshots
 
 ### Audio Engine & DSP
 
@@ -161,9 +214,61 @@ Other devices are untested: reports welcome.
 
 </details>
 
+## Install
+
+### Windows
+- Requires **Windows 10 or 11 (64-bit)**.
+- **Setup installer:** Run `Nyq-1.1.0-windows-x64-setup.exe` (or `-romaji-setup.exe`). Replaces previous Nyq NSIS installs in place while keeping your library and settings.
+- **Portable zip:** Extract `Nyq-1.1.0-windows-x64.zip` (or `-romaji.zip`) and run `Nyq.exe`.
+
+### Android
+- Requires **Android 7.0 or later**.
+- **arm64 only:** 32-bit (`armeabi-v7a`) phones and music players are not supported.
+- Download `nyq-1.0.0-beta.2-release.apk`, open it on your device, and allow *Install unknown apps* if prompted.
+
+## Upgrading Android from beta.1
+
+`1.0.0-beta.2` switches from the temporary test key used in `1.0.0-beta.1` to the final signing key, so this upgrade requires one uninstall:
+
+1. In your current Nyq: **Settings > Backup > Export backup** (save it outside the app, for example to `Downloads`).
+2. Uninstall Nyq (and Nyq Link if you have it).
+3. Install `nyq-1.0.0-beta.2-release.apk`.
+4. Open **Settings > Library > Add folder** to add your music folders again and let the scan finish, then go to **Settings > Backup > Import backup** to restore.
+5. This is the last reinstall: later versions install over beta.2.
+
+Backup restores your playlists, custom smart playlists, favourites, play counts, listening history, hidden-track rules, custom EQ presets, DAC/headphone profiles (without volume levels), per-track polarity settings, loudness scan results, and appearance/library preferences. Your music files, folders, and USB permissions stay out of the backup and come back via step 4.
+
+## Verify
+
+### Android APK
+```bash
+sha256sum -c SHA256SUMS.txt
+apksigner verify --print-certs nyq-1.0.0-beta.2-release.apk
+```
+
+Expected SHA-256 certificate fingerprint:
+
+```
+38:4C:BE:B5:2A:FB:D9:13:34:F0:DC:81:88:76:DB:67:C4:4C:A0:57:BA:A9:19:CD:F2:2A:5D:A0:1B:49:52:3C
+```
+
+### Windows (PowerShell)
+```powershell
+Get-FileHash Nyq-1.1.0-windows-x64-setup.exe -Algorithm SHA256
+```
+
+<!-- user: check this list -->
+## Tested on
+
+- **Desktop:** Windows 11 laptop (`1920 × 1080`, 125% scaling)
+- **Phones & tablets:** Huawei Mate 30, Huawei MatePad Pro (HarmonyOS 4.2), Astell&Kern Activo P1
+- **USB DACs:** Khadas Tone2 Pro, Questyle M15
+
+Other devices are untested: reports welcome.
+
 ## Feedback
 
-- **Bug reports:** Open a report via [GitHub Issues](https://github.com/aannaanndag/nyq-releases/issues/new/choose). For audio, USB DAC, or crash problems, include the text from **Settings > About > Diagnostics for support**.
+- **Bug reports:** Open a report via [GitHub Issues](https://github.com/aannaanndag/nyq-releases/issues/new/choose). For audio, USB DAC, or crash problems, include the text from **Settings > About > Diagnostics**.
 - **Questions and ideas:** Use [GitHub Discussions](https://github.com/aannaanndag/nyq-releases/discussions).
 
 ## Docs and notices
