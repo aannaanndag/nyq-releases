@@ -5,7 +5,7 @@ A local-first, bit-perfect Hi-Res music player for **Android** and **Desktop (Wi
 ![Android 7.0+ arm64](https://img.shields.io/badge/Android-7.0%2B%20(arm64)-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Windows 10/11 x64](https://img.shields.io/badge/Windows-10%2F11%20(x64)-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Offline first](https://img.shields.io/badge/network-offline%20first-555555?style=flat-square)
-[![Latest Android beta](https://img.shields.io/badge/android-v1.0.0--beta.2-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.2)
+[![Latest Android beta](https://img.shields.io/badge/android-v1.0.0--beta.3-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.3)
 [![Licence: freeware](https://img.shields.io/badge/licence-freeware-blue?style=flat-square)](LICENSE)
 
 <p align="center">
@@ -52,7 +52,7 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 | Platform | Version | Downloads |
 | :--- | :--- | :--- |
-| **Android (Beta)** | **[v1.0.0-beta.2](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.2)** (`versionCode 18`) | [nyq-1.0.0-beta.2-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/nyq-1.0.0-beta.2-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.2/libusb-source-bdd7079.zip) |
+| **Android (Beta)** | **[v1.0.0-beta.3](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.3)** (`versionCode 23`) | [nyq-1.0.0-beta.3-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/nyq-1.0.0-beta.3-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/libusb-source-bdd7079.zip) |
 | **Windows (x64)** | **v1.1.0 (build 4)** *(draft — attach assets when publishing)* | `Nyq-1.1.0-windows-x64-setup.exe` (`6.12 MB`) · `Nyq-1.1.0-windows-x64.zip` (`7.83 MB`) |
 | **Windows (x64 + Romaji)** | **v1.1.0 (build 4)** *(draft — attach assets when publishing)* | `Nyq-1.1.0-windows-x64-romaji-setup.exe` (`13.07 MB`) · `Nyq-1.1.0-windows-x64-romaji.zip` (`17.98 MB`) |
 
@@ -224,7 +224,7 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 ### Android
 - Requires **Android 7.0 or later**.
 - **arm64 only:** 32-bit (`armeabi-v7a`) phones and music players are not supported.
-- Download `nyq-1.0.0-beta.2-release.apk`, open it on your device, and allow *Install unknown apps* if prompted.
+- Download `nyq-1.0.0-beta.3-release.apk`, open it on your device, and allow *Install unknown apps* if prompted. Installs directly over `beta.2`.
 
 ## Upgrading Android from beta.1
 
@@ -243,7 +243,7 @@ Backup restores your playlists, custom smart playlists, favourites, play counts,
 ### Android APK
 ```bash
 sha256sum -c SHA256SUMS.txt
-apksigner verify --print-certs nyq-1.0.0-beta.2-release.apk
+apksigner verify --print-certs nyq-1.0.0-beta.3-release.apk
 ```
 
 Expected SHA-256 certificate fingerprint:

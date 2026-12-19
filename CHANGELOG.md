@@ -3,6 +3,27 @@ All notable changes to Nyq. Format: Keep a Changelog.
 
 ## [Unreleased]
 
+## [1.0.0-beta.3] - 2026-12-18
+
+### Added
+- Remote control from Nyq Link (play, pause, skip, seek, queue, Output mode, volume). Music stays on the playing device; turn off in **Settings > Playback > Let Nyq Link control playback**.
+- Balance (up to 6 dB, attenuate only) and Mono per output, included in Backup. Uses DAC hardware channel volume when supported.
+- USB DAC capability probing (**What this DAC accepts** in Settings > Output and Diagnostics) plus per-DAC output mode (Exclusive, Through Android, Android bit-perfect experimental).
+- Now Playing Output row & sheet (Original, Remaster, DSD64, DSD128), artist menu, and hold actions on main controls.
+- Dynamic range (DR) scan/display/sort/stats and Loudness "This track" card + peak hold line on Meters.
+- Lyrics tab, chip, current-line tracking, and per-track offset in Now Playing and full screen.
+- ABX blind test with waveform loop drag, loudness check/Trim B, 60 ms switching buffer, and tablet layout.
+- Contextual tips, battery saver DSD option, and What's new in Settings > About.
+
+### Changed
+- Unaccepted DAC rates switch cleanly to **Match the DAC** (default) or **Resample to a rate you pick**.
+- Unified Settings > EQ (Parametric · Graphic) sharing state with Now Playing; EQ A/B "Original" keeps preamp.
+- DSD upsampling renders in bursts; Now Playing tabs ordered Queue, Lyrics, Signal path, Loudness, Meters, EQ.
+
+### Fixed
+- Output changes apply immediately; Release the DAC closes USB cleanly and reports honestly if replugging is required.
+- Settings tabs no longer open scrolled partway down.
+
 ## [1.0.0-beta.2] - 2026-12-14
 
 ### Added
