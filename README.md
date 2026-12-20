@@ -55,8 +55,10 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 | Platform | Version | Downloads |
 | :--- | :--- | :--- |
 | **Android (Beta)** | **[v1.0.0-beta.3](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.3)** (`versionCode 23`) | [nyq-1.0.0-beta.3-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/nyq-1.0.0-beta.3-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/libusb-source-bdd7079.zip) |
-| **Windows (x64)** | **[desktop-v1.1.0](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0)** (build 5) | [Nyq-1.1.0-windows-x64-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/Nyq-1.1.0-windows-x64-setup.exe) (`7.88 MB`) · [Nyq-1.1.0-windows-x64.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/Nyq-1.1.0-windows-x64.zip) (`7.76 MB`) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/SHA256SUMS.txt) |
-| **Windows (x64 + Romaji)** | **[desktop-v1.1.0](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0)** (build 5) | [Nyq-1.1.0-windows-x64-romaji-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/Nyq-1.1.0-windows-x64-romaji-setup.exe) (`14.76 MB`) · [Nyq-1.1.0-windows-x64-romaji.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/Nyq-1.1.0-windows-x64-romaji.zip) (`17.92 MB`) |
+| **Windows (x64)** | **[desktop-v1.1.0-hotfix1](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-hotfix1)** (build 5 hotfix) | [Nyq-1.1.0-windows-x64-bootfix.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-hotfix1/Nyq-1.1.0-windows-x64-bootfix.zip) (`7.76 MB`) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-hotfix1/SHA256SUMS.txt) |
+| **Windows (x64 + Romaji)** | **[desktop-v1.1.0-hotfix1](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-hotfix1)** (build 5 hotfix) | [Nyq-1.1.0-windows-x64-romaji-bootfix.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-hotfix1/Nyq-1.1.0-windows-x64-romaji-bootfix.zip) (`17.92 MB`) |
+
+> **Windows 1.1.0 (build 5) installers and zips stop on "Loading your library…" and Settings will not open.** Use the hotfix zips above; they replace the `desktop-v1.1.0` downloads (installers are not republished yet).
 
 > **Which Windows download?** Choose the standard build (`Nyq-1.1.0-windows-x64`) for the smallest download, or the **romaji** build if you want offline Japanese lyrics romanisation (bundled IPADIC dictionary). Both are standalone builds without Nyq Link and share the same app ID and data folder, so switching keeps your library and settings.
 
@@ -220,8 +222,7 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 ### Windows
 - Requires **Windows 10 or 11 (64-bit)**.
-- **Setup installer:** Run `Nyq-1.1.0-windows-x64-setup.exe` (or `-romaji-setup.exe`). Replaces previous Nyq NSIS installs in place while keeping your library and settings.
-- **Portable zip:** Extract `Nyq-1.1.0-windows-x64.zip` (or `-romaji.zip`) and run `Nyq.exe`.
+- **Portable zip:** Close Nyq (including the tray icon), extract `Nyq-1.1.0-windows-x64-bootfix.zip` (or `-romaji-bootfix.zip`) to a new folder and run `Nyq.exe`. Your library and settings are kept; they live in `%LOCALAPPDATA%\NyqRust`.
 
 ### Android
 - Requires **Android 7.0 or later**.
@@ -256,7 +257,7 @@ Expected SHA-256 certificate fingerprint:
 
 ### Windows (PowerShell)
 ```powershell
-Get-FileHash Nyq-1.1.0-windows-x64-setup.exe -Algorithm SHA256
+Get-FileHash Nyq-1.1.0-windows-x64-bootfix.zip -Algorithm SHA256
 ```
 
 <!-- user: check this list -->

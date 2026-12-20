@@ -3,6 +3,12 @@ All notable changes to Nyq. Format: Keep a Changelog.
 
 ## [Unreleased]
 
+## [Windows 1.1.0 (build 5 hotfix)] - 2026-12-20
+
+### Fixed
+- Windows builds without Nyq Link stayed on "Loading your library…": Settings (and **Add music folder**) would not open, the player bar and Now Playing froze, and only drag and drop worked. Audio kept playing. Both the standard and romaji builds were affected.
+- Hotfix is published as portable zips only (`-bootfix.zip`); setup installers are not republished yet.
+
 ## [Windows 1.1.0 (build 5)] - 2026-12-20
 
 ### Added

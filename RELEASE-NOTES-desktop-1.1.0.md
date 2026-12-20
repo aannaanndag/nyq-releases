@@ -1,4 +1,19 @@
-# Nyq for Windows 1.1.0 (build 5)
+# Nyq for Windows 1.1.0 (build 5 hotfix)
+
+> **Fix:** the standalone (no Nyq Link) build 5 stayed on "Loading your library…", Settings would not open, and the player bar did not move, while audio kept playing. This hotfix fixes it for both builds. Close Nyq (including the tray icon), extract the new zip to a new folder and run `Nyq.exe`; your library and settings are kept. The app still reports build 5 in About.
+
+## Hotfix downloads & SHA-256
+
+| File | Size | SHA-256 |
+| :--- | ---: | :--- |
+| `Nyq-1.1.0-windows-x64-bootfix.zip` | 7.76 MB (8,139,012 B) | `3A25658608EA4558C1439F7EAE24FFB54032A8DE15CF79950A69CD0974E048FF` |
+| `Nyq-1.1.0-windows-x64-romaji-bootfix.zip` | 17.92 MB (18,786,578 B) | `037FA765AC1F3EFD9AAB82DF3E54A7D5C0DCADFFA156AF61382DE29D2F3284ED` |
+
+Portable zips only; setup installers are not republished yet.
+
+---
+
+# Nyq for Windows 1.1.0 (build 5) — original release
 
 Standalone Windows release (no Nyq Link included). Requires **Windows 10 or 11 (64-bit)**.
 
