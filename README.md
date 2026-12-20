@@ -1,11 +1,12 @@
 # Nyq
 
-A local-first, bit-perfect Hi-Res music player for **Android** and **Desktop (Windows / macOS)**. Sends your files to a DAC untouched, plays DSD, and can upsample PCM to DSD in real time.
+A local-first, bit-perfect Hi-Res music player currently available for **Android** and **Windows** (macOS planned). Sends your files to a DAC untouched, plays DSD, and can upsample PCM to DSD in real time.
 
 ![Android 7.0+ arm64](https://img.shields.io/badge/Android-7.0%2B%20(arm64)-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Windows 10/11 x64](https://img.shields.io/badge/Windows-10%2F11%20(x64)-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Offline first](https://img.shields.io/badge/network-offline%20first-555555?style=flat-square)
 [![Latest Android beta](https://img.shields.io/badge/android-v1.0.0--beta.3-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.3)
+[![Latest Windows release](https://img.shields.io/badge/windows-v1.1.0-0078D6?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0)
 [![Licence: freeware](https://img.shields.io/badge/licence-freeware-blue?style=flat-square)](LICENSE)
 
 <p align="center">
@@ -29,13 +30,11 @@ A local-first, bit-perfect Hi-Res music player for **Android** and **Desktop (Wi
 - **Precise volume popover:** Vertical dB slider (`0.5 / 1 / 3 dB` steps), per-DAC ceiling (`Never louder than`), TPDF dither below 0 dB, and bit-perfect bypass at 0.0 dB.
 - **Now Playing, Lyrics & Mini Player:** Karaoke line fill, font/size picker (`Aa`), optional offline Japanese romaji build, touchpad swipe open/close, and always-on-top Mini Player.
 - **Offline by default, optional online lookup:** Asks before any single lookup (LRCLIB lyrics, MusicBrainz / Cover Art Archive covers) and supports saving in Nyq, next to music, or inside tags with audio-checksum verification and 30-day undo.
-- **Nyq Link (built-in, off by default):** Unified master switch (zero sockets when off), network adapter selector skipping VPNs/non-LAN interfaces, fixed-port UPnP/DLNA renderer, local folder sharing, and `/remote/v1` contract `1.1` control.
 - **Grouped Tracks & Maintenance:** `Group by album` with sticky headers, tag editor, duplicate finder, hide rules, scan diagnostics, and Memory Basic mode.
 
 ### Android
 - **Exclusive USB DAC access:** Pauses safely before routing audio to an unclaimed USB DAC, with Remaster PCM upsampling and configurable DSD buffer ahead.
 - **Offline library, stats & share cards:** Fast search, format badges, favourites, playlists, listening stats, backup/restore, and Story/Square/Minimal share cards.
-- **Nyq Link companion app (`v0.3.1`):** Network browsing and remote control for Nyq on Android and Windows — now with a full tablet Now Playing remote layout (landscape two-column, portrait bottom sheet, Hi-Res covers, contract `1.1` support). Phones stay unchanged.
 
 ## What "bit-perfect" means in Nyq
 
@@ -49,18 +48,17 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 ## Privacy
 
 - **Android:** No internet permission. It collects nothing and sends nothing.
-- **Desktop:** Offline unless you explicitly go online to find lyrics or covers (always asks first unless disabled or in a timed online window). Optional LAN **Nyq Link** is off by default. Zero accounts and zero tracking.
+- **Windows:** Offline unless you explicitly go online to find lyrics or covers (always asks first unless disabled or in a timed online window). Zero accounts and zero tracking.
 
 ## Download
 
 | Platform | Version | Downloads |
 | :--- | :--- | :--- |
 | **Android (Beta)** | **[v1.0.0-beta.3](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.3)** (`versionCode 23`) | [nyq-1.0.0-beta.3-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/nyq-1.0.0-beta.3-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/libusb-source-bdd7079.zip) |
-| **Nyq Link (Android)** | **v0.3.1** (`versionCode 5`, *draft*) | `nyq-link-0.3.1-release.apk` (`4.63 MB`) · [Release notes](RELEASE-NOTES-link-0.3.1.md) |
-| **Windows (x64)** | **v1.1.0 (build 5)** *(draft — attach assets when publishing)* | `Nyq-1.1.0-5-setup-x64.exe` (`8.59 MB`) · `Nyq-1.1.0-5-windows-x64.zip` (`8.90 MB`) · `Nyq-1.1.0-5-windows-x64-hotfix.zip` (`8.90 MB`) |
-| **Windows (x64 + Romaji)** | **v1.1.0 (build 5)** *(draft — attach assets when publishing)* | `Nyq-1.1.0-5-romaji-setup-x64.exe` (`15.57 MB`) · `Nyq-1.1.0-5-windows-x64-romaji.zip` (`19.05 MB`) |
+| **Windows (x64)** | **[desktop-v1.1.0](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0)** (build 5) | [Nyq-1.1.0-windows-x64-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/Nyq-1.1.0-windows-x64-setup.exe) (`7.88 MB`) · [Nyq-1.1.0-windows-x64.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/Nyq-1.1.0-windows-x64.zip) (`7.76 MB`) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/SHA256SUMS.txt) |
+| **Windows (x64 + Romaji)** | **[desktop-v1.1.0](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0)** (build 5) | [Nyq-1.1.0-windows-x64-romaji-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/Nyq-1.1.0-windows-x64-romaji-setup.exe) (`14.76 MB`) · [Nyq-1.1.0-windows-x64-romaji.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0/Nyq-1.1.0-windows-x64-romaji.zip) (`17.92 MB`) |
 
-> **Which Windows download?** Choose the standard build (`Nyq-1.1.0-5-windows-x64`) for the smallest download, or the **romaji** build if you want offline Japanese lyrics romanisation (bundled IPADIC dictionary). The portable hotfix zip includes commit `52401e6` (silent firewall check, DLNA fix, surfaced approval banner). All variants share the same app ID and data folder, so switching keeps your library and settings.
+> **Which Windows download?** Choose the standard build (`Nyq-1.1.0-windows-x64`) for the smallest download, or the **romaji** build if you want offline Japanese lyrics romanisation (bundled IPADIC dictionary). Both are standalone builds without Nyq Link and share the same app ID and data folder, so switching keeps your library and settings.
 
 ## Desktop Screenshots (Windows 10/11)
 
@@ -222,8 +220,8 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 ### Windows
 - Requires **Windows 10 or 11 (64-bit)**.
-- **Setup installer:** Run `Nyq-1.1.0-5-setup-x64.exe` (or `Nyq-1.1.0-5-romaji-setup-x64.exe`). Replaces previous Nyq NSIS installs in place while keeping your library and settings.
-- **Portable zip:** Extract `Nyq-1.1.0-5-windows-x64.zip` (or `-hotfix.zip` / `-romaji.zip`) and run `Nyq.exe`.
+- **Setup installer:** Run `Nyq-1.1.0-windows-x64-setup.exe` (or `-romaji-setup.exe`). Replaces previous Nyq NSIS installs in place while keeping your library and settings.
+- **Portable zip:** Extract `Nyq-1.1.0-windows-x64.zip` (or `-romaji.zip`) and run `Nyq.exe`.
 
 ### Android
 - Requires **Android 7.0 or later**.
@@ -248,10 +246,9 @@ Backup restores your playlists, custom smart playlists, favourites, play counts,
 ```bash
 sha256sum -c SHA256SUMS.txt
 apksigner verify --print-certs nyq-1.0.0-beta.3-release.apk
-apksigner verify --print-certs nyq-link-0.3.1-release.apk
 ```
 
-Expected SHA-256 certificate fingerprint (shared by Nyq and Nyq Link):
+Expected SHA-256 certificate fingerprint:
 
 ```
 38:4C:BE:B5:2A:FB:D9:13:34:F0:DC:81:88:76:DB:67:C4:4C:A0:57:BA:A9:19:CD:F2:2A:5D:A0:1B:49:52:3C
@@ -259,7 +256,7 @@ Expected SHA-256 certificate fingerprint (shared by Nyq and Nyq Link):
 
 ### Windows (PowerShell)
 ```powershell
-Get-FileHash Nyq-1.1.0-5-setup-x64.exe -Algorithm SHA256
+Get-FileHash Nyq-1.1.0-windows-x64-setup.exe -Algorithm SHA256
 ```
 
 <!-- user: check this list -->
@@ -278,8 +275,7 @@ Other devices are untested: reports welcome.
 
 ## Docs and notices
 
-- [RELEASE-NOTES-desktop-1.1.0.md](RELEASE-NOTES-desktop-1.1.0.md) — Nyq Desktop v1.1.0 (build 5) draft notes & SHA-256 hashes
-- [RELEASE-NOTES-link-0.3.1.md](RELEASE-NOTES-link-0.3.1.md) — Nyq Link (Android) v0.3.1 draft notes & SHA-256 hash
+- [RELEASE-NOTES-desktop-1.1.0.md](RELEASE-NOTES-desktop-1.1.0.md) — Nyq for Windows 1.1.0 (build 5) release notes & SHA-256 hashes
 - [BETA.md](BETA.md) — Beta guide, upgrade steps, and known issues
 - [CHANGELOG.md](CHANGELOG.md) — Release history
 - [NOTICE](NOTICE) — Third-party open-source licences and `libusb` notice

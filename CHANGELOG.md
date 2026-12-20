@@ -3,12 +3,12 @@ All notable changes to Nyq. Format: Keep a Changelog.
 
 ## [Unreleased]
 
-## [Desktop 1.1.0 (build 5)] - 2026-12-20
+## [Windows 1.1.0 (build 5)] - 2026-12-20
 
 ### Added
+- Standalone Windows release (`no-Link` standard and offline Japanese romaji builds; installer and portable zip).
 - Redesigned 3-column Signal path card (`This PC`, `How Nyq sends`, `DAC`) with compact `Source → Path → DAC` boxes and click/keyboard Path popover.
-- Full Windows **Nyq Link** v1: unified master switch (zero open sockets when off), LAN adapter selector skipping VPNs and non-private addresses by default, fixed-port UPnP/DLNA MediaRenderer with `SO_REUSEADDR` SSDP discovery, local media folder sharing, and `/remote/v1` contract `1.1` support (`outputModes`, `signalPath`, `volume.db`/`ceiling`, `X-Art-Source-Px`).
-- Hearing safety (−48 dB safe start on unconfirmed exclusive DACs, per-DAC volume control mode, confirmation for native DSD / 0.0 dB), precise vertical dB volume popover (`0.5 / 1 / 3 dB` steps, per-DAC ceiling, TPDF dither below 0 dB), `Group by album` sticky headers, offline-first online lyrics/cover lookup with confirmation dialog, and checksum-verified tag writing with 30-day undo (Round 4).
+- Hearing safety (−48 dB safe start on unconfirmed exclusive DACs, per-DAC volume control mode, confirmation for native DSD / 0.0 dB), precise vertical dB volume popover (`0.5 / 1 / 3 dB` steps, per-DAC ceiling, TPDF dither below 0 dB), `Group by album` sticky headers, offline-first online lyrics/cover lookup with confirmation dialog, and checksum-verified tag writing with 30-day undo.
 
 ### Changed
 - Smooth large-library architecture: `nyq-art` thumbnail protocol, windowed SQLite paging, rAF-coalesced virtualisation, and automatic OOM recovery tested up to 50,000 tracks.
@@ -16,22 +16,7 @@ All notable changes to Nyq. Format: Keep a Changelog.
 - Lyrics view keeps layout steady when the queue ends, removes cover-size tooltip in full-screen lyrics, and dims/scales covers while paused without a play icon overlay.
 
 ### Fixed
-- Eliminated Windows console window flash during Firewall checks (`52401e6`).
-- Fixed DLNA media server compatibility handling and surfaced the pairing approval banner clearly (`52401e6`).
 - Fixed blurred cover edge line in light-theme Lyrics view.
-
-## [Nyq Link 0.3.1] - 2026-12-20
-
-### Added
-- Tablet Now Playing remote layout matching Nyq's tablet UI (`smallestScreenWidthDp >= 600`): two-column landscape (`>= 900 dp` wide) with square cover + `Queue | Signal path` card, centred portrait column with draggable bottom sheet, and compact-height split-screen layout (`< 480 dp`).
-- Top bar device pill with paired-device switcher sheet; idle, disabled, and connection-lost states keep the dimmed cover in place.
-- Optional contract `1.1` parsing (`outputModes`, ordered `signalPath` stages/verdict, `volume.db`/`ceiling`, `X-Art-Source-Px`) with clean `0.3.0` fallback.
-- High-resolution cover loading (`600`/`1000`/`1600` buckets up to `2048 px`, `ARGB_8888`, `FilterQuality.High`, 150 ms cross-fade, current + next memory cap).
-- Tablet width cap (`720 dp` centred) for Players tab and mini control bar.
-
-### Changed
-- Phones (`< 600 dp` smallest width) remain completely unchanged from `0.3.0`.
-- Window-size driven live switching preserves active tab, bottom sheet state, and queue scroll position across rotation and floating-window resizing.
 
 ## [1.0.0-beta.3] - 2026-12-18
 
