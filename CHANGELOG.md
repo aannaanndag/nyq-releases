@@ -49,7 +49,7 @@ All notable changes to Nyq. Format: Keep a Changelog.
 ### Fixed
 - Fixed blurred cover edge line in light-theme Lyrics view.
 
-## [1.0.0-beta.3] - 2026-12-18
+## [Android 1.0.0-beta.3] - 2026-12-18
 
 ### Added
 - Remote control from Nyq Link (play, pause, skip, seek, queue, Output mode, volume). Music stays on the playing device; turn off in **Settings > Playback > Let Nyq Link control playback**.
@@ -70,7 +70,7 @@ All notable changes to Nyq. Format: Keep a Changelog.
 - Output changes apply immediately; Release the DAC closes USB cleanly and reports honestly if replugging is required.
 - Settings tabs no longer open scrolled partway down.
 
-## [1.0.0-beta.2] - 2026-12-14
+## [Android 1.0.0-beta.2] - 2026-12-14
 
 ### Added
 - Final release signing key used across all builds, so future updates install in place without uninstalling.
@@ -85,7 +85,7 @@ All notable changes to Nyq. Format: Keep a Changelog.
 ### Fixed
 - Fixed "Fill from file name" pattern matching on Android 7.0–7.1.
 
-## [1.0.0-beta.1] - 2026-12-14
+## [Android 1.0.0-beta.1] - 2026-12-14
 
 ### Highlights
 - **Audio and USB DAC:** Safer USB DAC start-up (pauses instead of playing loudly through Android before access is granted), safe digital start level, configurable DSD upsampling buffer, gapless playback fixes, and Remaster PCM upsampling.

@@ -10,7 +10,7 @@ A local-first, bit-perfect Hi-Res music player currently available for **Android
 [![Licence: freeware](https://img.shields.io/badge/licence-freeware-blue?style=flat-square)](LICENSE)
 
 <p align="center">
-  <img src="screenshots/desktop/00-hero-desktop-and-android.png" alt="Nyq Desktop and Android" width="900" />
+  <img src="screenshots/windows/00-hero-desktop-and-android.png" alt="Nyq for Windows and Android" width="900" />
 </p>
 
 ## Features
@@ -23,7 +23,7 @@ A local-first, bit-perfect Hi-Res music player currently available for **Android
 - **Parametric & Graphic EQ, Crossfeed, Polarity & Loudness:** 10-band Graphic EQ, interactive Parametric EQ, Bauer (bs2b) headphone crossfeed, absolute polarity, and BS.1770-4 loudness levelling.
 - **Live Metering:** Analogue-style VU dials, L/R peak/RMS bars, stereo balance, spectrum analyser, and LUFS / True Peak history.
 
-### Desktop (Windows 10/11; macOS planned)
+### Windows (10/11; macOS planned)
 - **64-bit ASIO & WASAPI Exclusive:** Native DSD64–DSD512 (ASIO) and polled exclusive PCM/DoP (WASAPI) with unplugged-DAC detection and configurable auto-release.
 - **Signal path card:** 3-column layout (`This PC`, `How Nyq sends`, `DAC`) pinned at the top of Output, with `Source → Path → DAC` boxes, Path popover, one authoritative rate everywhere, and **Find ASIO driver** when your DAC has none installed.
 - **Interface size:** 100–150% in **Settings > Appearance** for screens at 100% Windows scaling; EQ and Output keep the side panel on wide windows.
@@ -60,14 +60,12 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 | **Windows (x64)** | **[desktop-v1.1.0-build6](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-build6)** (build 6) | [Nyq-1.1.0-6-windows-x64-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-setup.exe) (`7.88 MB`) · [Nyq-1.1.0-6-windows-x64.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64.zip) (`7.77 MB`) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/SHA256SUMS.txt) |
 | **Windows (x64 + Romaji)** | **[desktop-v1.1.0-build6](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-build6)** (build 6) | [Nyq-1.1.0-6-windows-x64-romaji-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-romaji-setup.exe) (`14.81 MB`) · [Nyq-1.1.0-6-windows-x64-romaji.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-romaji.zip) (`17.92 MB`) |
 
-> **Build 6 replaces build 5 and the build 5 hotfix**, and includes the hotfix's fix for the stuck "Loading your library…" screen. Installers are available again.
-
 > **Which Windows download?** Choose the standard build (`Nyq-1.1.0-6-windows-x64`) for the smallest download, or the **romaji** build if you want offline Japanese lyrics romanisation (bundled IPADIC dictionary). Both are standalone builds without Nyq Link and share the same app ID and data folder, so switching keeps your library and settings. Use the `-setup.exe` installer, or the `.zip` for a portable copy.
 
-## Desktop Screenshots (Windows 10/11)
+## Windows Screenshots
 
 <p align="center">
-  <img src="screenshots/desktop/00-hero-desktop.png" alt="Nyq Desktop Meters" width="840" />
+  <img src="screenshots/windows/00-hero-desktop.png" alt="Nyq Desktop Meters" width="840" />
 </p>
 
 <details>
@@ -75,16 +73,16 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/desktop/01-home-and-library/01-home-dark.png" width="410" alt="Desktop Home Dark" /><br /><sub><b>Home (Dark)</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/01-home-and-library/01-home-light.png" width="410" alt="Desktop Home Light" /><br /><sub><b>Home (Light)</b></sub></td>
+    <td align="center"><img src="screenshots/windows/01-home-and-library/01-home-dark.png" width="410" alt="Desktop Home Dark" /><br /><sub><b>Home (Dark)</b></sub></td>
+    <td align="center"><img src="screenshots/windows/01-home-and-library/01-home-light.png" width="410" alt="Desktop Home Light" /><br /><sub><b>Home (Light)</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/desktop/01-home-and-library/02-albums-grid-dark.png" width="410" alt="Desktop Albums Grid" /><br /><sub><b>Albums Grid</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/01-home-and-library/03-tracks-grouped-dark.png" width="410" alt="Desktop Tracks Grouped by Album" /><br /><sub><b>Tracks (Grouped by album)</b></sub></td>
+    <td align="center"><img src="screenshots/windows/01-home-and-library/02-albums-grid-dark.png" width="410" alt="Desktop Albums Grid" /><br /><sub><b>Albums Grid</b></sub></td>
+    <td align="center"><img src="screenshots/windows/01-home-and-library/03-tracks-grouped-dark.png" width="410" alt="Desktop Tracks Grouped by Album" /><br /><sub><b>Tracks (Grouped by album)</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/desktop/01-home-and-library/04-tracks-sort-menu-dark.png" width="410" alt="Desktop Tracks Sort Menu" /><br /><sub><b>Tracks Sort Popover</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/01-home-and-library/05-listening-stats-dark.png" width="410" alt="Desktop Listening Stats" /><br /><sub><b>Listening Stats</b></sub></td>
+    <td align="center"><img src="screenshots/windows/01-home-and-library/04-tracks-sort-menu-dark.png" width="410" alt="Desktop Tracks Sort Menu" /><br /><sub><b>Tracks Sort Popover</b></sub></td>
+    <td align="center"><img src="screenshots/windows/01-home-and-library/05-listening-stats-dark.png" width="410" alt="Desktop Listening Stats" /><br /><sub><b>Listening Stats</b></sub></td>
   </tr>
 </table>
 
@@ -95,15 +93,15 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/desktop/02-now-playing/01-now-playing-cover-dark.png" width="410" alt="Desktop Now Playing Cover" /><br /><sub><b>Cover View (Playing)</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/02-now-playing/03-now-playing-cover-paused-dark.png" width="410" alt="Desktop Now Playing Cover Paused" /><br /><sub><b>Cover View (Paused — dimmed &amp; scaled)</b></sub></td>
+    <td align="center"><img src="screenshots/windows/02-now-playing/01-now-playing-cover-dark.png" width="410" alt="Desktop Now Playing Cover" /><br /><sub><b>Cover View (Playing)</b></sub></td>
+    <td align="center"><img src="screenshots/windows/02-now-playing/03-now-playing-cover-paused-dark.png" width="410" alt="Desktop Now Playing Cover Paused" /><br /><sub><b>Cover View (Paused — dimmed &amp; scaled)</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/desktop/02-now-playing/02-now-playing-lyrics-dark.png" width="410" alt="Desktop Lyrics Dark" /><br /><sub><b>Lyrics View (Dark)</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/02-now-playing/02-now-playing-lyrics-light.png" width="410" alt="Desktop Lyrics Light" /><br /><sub><b>Lyrics View (Light)</b></sub></td>
+    <td align="center"><img src="screenshots/windows/02-now-playing/02-now-playing-lyrics-dark.png" width="410" alt="Desktop Lyrics Dark" /><br /><sub><b>Lyrics View (Dark)</b></sub></td>
+    <td align="center"><img src="screenshots/windows/02-now-playing/02-now-playing-lyrics-light.png" width="410" alt="Desktop Lyrics Light" /><br /><sub><b>Lyrics View (Light)</b></sub></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><img src="screenshots/desktop/02-now-playing/04-mini-player-dark.png" width="360" alt="Desktop Mini Player" /><br /><sub><b>Mini Player</b></sub></td>
+    <td align="center" colspan="2"><img src="screenshots/windows/02-now-playing/04-mini-player-dark.png" width="360" alt="Desktop Mini Player" /><br /><sub><b>Mini Player</b></sub></td>
   </tr>
 </table>
 
@@ -114,12 +112,12 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/desktop/03-audio-engine-and-meters/01-output-signal-path-dark.png" width="410" alt="Desktop Output Signal Path" /><br /><sub><b>Output &amp; Signal Path</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/03-audio-engine-and-meters/02-meters-full-dark.png" width="410" alt="Desktop Full Meters" /><br /><sub><b>VU Meters, Spectrum &amp; Loudness</b></sub></td>
+    <td align="center"><img src="screenshots/windows/03-audio-engine-and-meters/01-output-signal-path-dark.png" width="410" alt="Desktop Output Signal Path" /><br /><sub><b>Output &amp; Signal Path</b></sub></td>
+    <td align="center"><img src="screenshots/windows/03-audio-engine-and-meters/02-meters-full-dark.png" width="410" alt="Desktop Full Meters" /><br /><sub><b>VU Meters, Spectrum &amp; Loudness</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/desktop/03-audio-engine-and-meters/03-eq-studio-dark.png" width="410" alt="Desktop EQ Studio" /><br /><sub><b>Dual EQ Studio</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/03-audio-engine-and-meters/04-precise-volume-popover-dark.png" width="410" alt="Desktop Precise Volume Popover" /><br /><sub><b>Precise Volume Popover</b></sub></td>
+    <td align="center"><img src="screenshots/windows/03-audio-engine-and-meters/03-eq-studio-dark.png" width="410" alt="Desktop EQ Studio" /><br /><sub><b>Dual EQ Studio</b></sub></td>
+    <td align="center"><img src="screenshots/windows/03-audio-engine-and-meters/04-precise-volume-popover-dark.png" width="410" alt="Desktop Precise Volume Popover" /><br /><sub><b>Precise Volume Popover</b></sub></td>
   </tr>
 </table>
 
@@ -130,12 +128,12 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/desktop/04-dac-and-settings/01-settings-online-dark.png" width="410" alt="Desktop Settings Online" /><br /><sub><b>Online &amp; Tag Writing</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/04-dac-and-settings/02-settings-memory-dark.png" width="410" alt="Desktop Settings Memory" /><br /><sub><b>Memory Mode</b></sub></td>
+    <td align="center"><img src="screenshots/windows/04-dac-and-settings/01-settings-online-dark.png" width="410" alt="Desktop Settings Online" /><br /><sub><b>Online &amp; Tag Writing</b></sub></td>
+    <td align="center"><img src="screenshots/windows/04-dac-and-settings/02-settings-memory-dark.png" width="410" alt="Desktop Settings Memory" /><br /><sub><b>Memory Mode</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/desktop/04-dac-and-settings/03-settings-playback-dark.png" width="410" alt="Desktop Settings Playback" /><br /><sub><b>Playback</b></sub></td>
-    <td align="center"><img src="screenshots/desktop/04-dac-and-settings/04-settings-library-dark.png" width="410" alt="Desktop Settings Library" /><br /><sub><b>Library &amp; Tag Undo</b></sub></td>
+    <td align="center"><img src="screenshots/windows/04-dac-and-settings/03-settings-playback-dark.png" width="410" alt="Desktop Settings Playback" /><br /><sub><b>Playback</b></sub></td>
+    <td align="center"><img src="screenshots/windows/04-dac-and-settings/04-settings-library-dark.png" width="410" alt="Desktop Settings Library" /><br /><sub><b>Library &amp; Tag Undo</b></sub></td>
   </tr>
 </table>
 
@@ -147,10 +145,10 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/01-signal-path-usb-dsd128.jpg" width="205" alt="Signal Path USB Direct DSD128" /><br /><sub><b>Signal Path (DSD128 DoP)</b></sub></td>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/03-loudness-lufs.jpg" width="205" alt="Live LUFS Loudness" /><br /><sub><b>Live LUFS &amp; True Peak</b></sub></td>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/04-meters-vu-spectrum.jpg" width="205" alt="VU &amp; Spectrum Meters" /><br /><sub><b>VU &amp; Spectrum Meters</b></sub></td>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/05-parametric-eq-graph.jpg" width="205" alt="Parametric EQ Graph" /><br /><sub><b>Parametric EQ Graph</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/03-audio-engine-and-meters/01-signal-path-usb-dsd128.jpg" width="205" alt="Signal Path USB Direct DSD128" /><br /><sub><b>Signal Path (DSD128 DoP)</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/03-audio-engine-and-meters/03-loudness-lufs.jpg" width="205" alt="Live LUFS Loudness" /><br /><sub><b>Live LUFS &amp; True Peak</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/03-audio-engine-and-meters/04-meters-vu-spectrum.jpg" width="205" alt="VU &amp; Spectrum Meters" /><br /><sub><b>VU &amp; Spectrum Meters</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/03-audio-engine-and-meters/05-parametric-eq-graph.jpg" width="205" alt="Parametric EQ Graph" /><br /><sub><b>Parametric EQ Graph</b></sub></td>
   </tr>
 </table>
 
@@ -159,10 +157,10 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/01-home-and-library/01-home.jpg" width="205" alt="Home" /><br /><sub><b>Home</b></sub></td>
-    <td align="center"><img src="screenshots/01-home-and-library/02-library-albums.jpg" width="205" alt="Albums Grid" /><br /><sub><b>Albums Grid</b></sub></td>
-    <td align="center"><img src="screenshots/01-home-and-library/03-library-songs-sort.jpg" width="205" alt="Songs &amp; Sort Menu" /><br /><sub><b>Songs &amp; Sort Menu</b></sub></td>
-    <td align="center"><img src="screenshots/01-home-and-library/04-search.jpg" width="205" alt="Offline Search" /><br /><sub><b>Offline Search</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/01-home-and-library/01-home.jpg" width="205" alt="Home" /><br /><sub><b>Home</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/01-home-and-library/02-library-albums.jpg" width="205" alt="Albums Grid" /><br /><sub><b>Albums Grid</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/01-home-and-library/03-library-songs-sort.jpg" width="205" alt="Songs &amp; Sort Menu" /><br /><sub><b>Songs &amp; Sort Menu</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/01-home-and-library/04-search.jpg" width="205" alt="Offline Search" /><br /><sub><b>Offline Search</b></sub></td>
   </tr>
 </table>
 
@@ -173,16 +171,16 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/02-now-playing/01-now-playing-usb-dsd128.jpg" width="205" alt="Now Playing USB DSD128" /><br /><sub><b>USB Direct (DSD128)</b></sub></td>
-    <td align="center"><img src="screenshots/02-now-playing/02-now-playing-usb-pcm-mp3.jpg" width="205" alt="Now Playing USB PCM MP3" /><br /><sub><b>USB Direct (MP3 320)</b></sub></td>
-    <td align="center"><img src="screenshots/02-now-playing/03-now-playing-device-playing.jpg" width="205" alt="Now Playing Device Playing" /><br /><sub><b>Device Output (Playing)</b></sub></td>
-    <td align="center"><img src="screenshots/02-now-playing/04-now-playing-device-paused.jpg" width="205" alt="Now Playing Device Paused" /><br /><sub><b>Device Output (Paused)</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/02-now-playing/01-now-playing-usb-dsd128.jpg" width="205" alt="Now Playing USB DSD128" /><br /><sub><b>USB Direct (DSD128)</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/02-now-playing/02-now-playing-usb-pcm-mp3.jpg" width="205" alt="Now Playing USB PCM MP3" /><br /><sub><b>USB Direct (MP3 320)</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/02-now-playing/03-now-playing-device-playing.jpg" width="205" alt="Now Playing Device Playing" /><br /><sub><b>Device Output (Playing)</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/02-now-playing/04-now-playing-device-paused.jpg" width="205" alt="Now Playing Device Paused" /><br /><sub><b>Device Output (Paused)</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/02-now-playing/05-fullscreen-art.jpg" width="205" alt="Fullscreen Art" /><br /><sub><b>Fullscreen Art</b></sub></td>
-    <td align="center"><img src="screenshots/02-now-playing/06-ambient-mode.jpg" width="205" alt="Ambient Mode" /><br /><sub><b>Ambient Mode</b></sub></td>
-    <td align="center"><img src="screenshots/02-now-playing/07-share-card.jpg" width="205" alt="Share Card Generator" /><br /><sub><b>Share Card</b></sub></td>
-    <td align="center"><img src="screenshots/02-now-playing/08-now-playing-menu.jpg" width="205" alt="Now Playing Menu" /><br /><sub><b>Now Playing Menu</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/02-now-playing/05-fullscreen-art.jpg" width="205" alt="Fullscreen Art" /><br /><sub><b>Fullscreen Art</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/02-now-playing/06-ambient-mode.jpg" width="205" alt="Ambient Mode" /><br /><sub><b>Ambient Mode</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/02-now-playing/07-share-card.jpg" width="205" alt="Share Card Generator" /><br /><sub><b>Share Card</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/02-now-playing/08-now-playing-menu.jpg" width="205" alt="Now Playing Menu" /><br /><sub><b>Now Playing Menu</b></sub></td>
   </tr>
 </table>
 
@@ -193,10 +191,10 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/02-signal-path-android-mixer.jpg" width="205" alt="Signal Path Android Mixer" /><br /><sub><b>Signal Path (Android Mixer)</b></sub></td>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/06-eq-parametric-preset.jpg" width="205" alt="Parametric EQ Presets" /><br /><sub><b>Parametric EQ Presets</b></sub></td>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/07-eq-graphic.jpg" width="205" alt="Graphic EQ" /><br /><sub><b>Graphic EQ</b></sub></td>
-    <td align="center"><img src="screenshots/03-audio-engine-and-meters/08-crossfeed.jpg" width="205" alt="Headphone Crossfeed" /><br /><sub><b>Crossfeed</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/03-audio-engine-and-meters/02-signal-path-android-mixer.jpg" width="205" alt="Signal Path Android Mixer" /><br /><sub><b>Signal Path (Android Mixer)</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/03-audio-engine-and-meters/06-eq-parametric-preset.jpg" width="205" alt="Parametric EQ Presets" /><br /><sub><b>Parametric EQ Presets</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/03-audio-engine-and-meters/07-eq-graphic.jpg" width="205" alt="Graphic EQ" /><br /><sub><b>Graphic EQ</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/03-audio-engine-and-meters/08-crossfeed.jpg" width="205" alt="Headphone Crossfeed" /><br /><sub><b>Crossfeed</b></sub></td>
   </tr>
 </table>
 
@@ -207,14 +205,14 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/04-dac-and-settings/01-settings-usb-dac.jpg" width="205" alt="USB DAC Settings" /><br /><sub><b>USB DAC Access</b></sub></td>
-    <td align="center"><img src="screenshots/04-dac-and-settings/02-dac-volume-control.jpg" width="205" alt="DAC Volume Control" /><br /><sub><b>DAC Volume Control</b></sub></td>
-    <td align="center"><img src="screenshots/04-dac-and-settings/03-settings-dsd128.jpg" width="205" alt="DSD128 Upsampling Settings" /><br /><sub><b>DSD128 Settings</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/04-dac-and-settings/01-settings-usb-dac.jpg" width="205" alt="USB DAC Settings" /><br /><sub><b>USB DAC Access</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/04-dac-and-settings/02-dac-volume-control.jpg" width="205" alt="DAC Volume Control" /><br /><sub><b>DAC Volume Control</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/04-dac-and-settings/03-settings-dsd128.jpg" width="205" alt="DSD128 Upsampling Settings" /><br /><sub><b>DSD128 Settings</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/04-dac-and-settings/04-settings-remaster-pcm.jpg" width="205" alt="Remaster PCM Upsampler" /><br /><sub><b>Remaster (PCM Upsampler)</b></sub></td>
-    <td align="center"><img src="screenshots/04-dac-and-settings/05-settings-dac-voltage-headphones.jpg" width="205" alt="DAC Voltage &amp; Headphones" /><br /><sub><b>DAC Voltage &amp; Headphones</b></sub></td>
-    <td align="center"><img src="screenshots/04-dac-and-settings/06-settings-ambient-screen.jpg" width="205" alt="Ambient Screen Settings" /><br /><sub><b>Ambient Screen Settings</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/04-dac-and-settings/04-settings-remaster-pcm.jpg" width="205" alt="Remaster PCM Upsampler" /><br /><sub><b>Remaster (PCM Upsampler)</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/04-dac-and-settings/05-settings-dac-voltage-headphones.jpg" width="205" alt="DAC Voltage &amp; Headphones" /><br /><sub><b>DAC Voltage &amp; Headphones</b></sub></td>
+    <td align="center"><img src="screenshots/android-phone/04-dac-and-settings/06-settings-ambient-screen.jpg" width="205" alt="Ambient Screen Settings" /><br /><sub><b>Ambient Screen Settings</b></sub></td>
   </tr>
 </table>
 
@@ -267,7 +265,7 @@ Get-FileHash Nyq-1.1.0-6-windows-x64-setup.exe -Algorithm SHA256
 <!-- user: check this list -->
 ## Tested on
 
-- **Desktop:** Windows 11 laptop (`1920 × 1080`, 125% scaling)
+- **Windows:** Windows 11 laptop (`1920 × 1080`, 125% scaling)
 - **Phones & tablets:** Huawei Mate 30, Huawei MatePad Pro (HarmonyOS 4.2), Astell&Kern Activo P1
 - **USB DACs:** Khadas Tone2 Pro, Questyle M15
 
@@ -280,7 +278,7 @@ Other devices are untested: reports welcome.
 
 ## Docs and notices
 
-- [RELEASE-NOTES-desktop-1.1.0.md](RELEASE-NOTES-desktop-1.1.0.md) — Nyq for Windows 1.1.0 (build 6, and earlier builds) release notes & SHA-256 hashes
+- [RELEASE-NOTES-windows-1.1.0.md](RELEASE-NOTES-windows-1.1.0.md) — Nyq for Windows 1.1.0 (build 6) release notes & SHA-256 hashes
 - [BETA.md](BETA.md) — Beta guide, upgrade steps, and known issues
 - [CHANGELOG.md](CHANGELOG.md) — Release history
 - [NOTICE](NOTICE) — Third-party open-source licences and `libusb` notice
