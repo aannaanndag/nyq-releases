@@ -6,7 +6,7 @@ A local-first, bit-perfect Hi-Res music player currently available for **Android
 ![Windows 10/11 x64](https://img.shields.io/badge/Windows-10%2F11%20(x64)-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Offline first](https://img.shields.io/badge/network-offline%20first-555555?style=flat-square)
 [![Latest Android beta](https://img.shields.io/badge/android-v1.0.0--beta.3-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.3)
-[![Latest Windows release](https://img.shields.io/badge/windows-v1.1.0-0078D6?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0)
+[![Latest Windows release](https://img.shields.io/badge/windows-v1.1.0%20build%206-0078D6?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-build6)
 [![Licence: freeware](https://img.shields.io/badge/licence-freeware-blue?style=flat-square)](LICENSE)
 
 <p align="center">
@@ -25,10 +25,12 @@ A local-first, bit-perfect Hi-Res music player currently available for **Android
 
 ### Desktop (Windows 10/11; macOS planned)
 - **64-bit ASIO & WASAPI Exclusive:** Native DSD64–DSD512 (ASIO) and polled exclusive PCM/DoP (WASAPI) with unplugged-DAC detection and configurable auto-release.
-- **Redesigned Signal path card:** Fixed-height 3-column layout (`This PC`, `How Nyq sends`, `DAC`) with `Source → Path → DAC` boxes, Path popover, and one authoritative rate everywhere.
+- **Signal path card:** 3-column layout (`This PC`, `How Nyq sends`, `DAC`) pinned at the top of Output, with `Source → Path → DAC` boxes, Path popover, one authoritative rate everywhere, and **Find ASIO driver** when your DAC has none installed.
+- **Interface size:** 100–150% in **Settings > Appearance** for screens at 100% Windows scaling; EQ and Output keep the side panel on wide windows.
 - **Smooth large libraries:** Thumbnail protocol (`nyq-art`), windowed paging, and strict virtualisation tested smoothly up to 50,000 tracks.
 - **Precise volume popover:** Vertical dB slider (`0.5 / 1 / 3 dB` steps), per-DAC ceiling (`Never louder than`), TPDF dither below 0 dB, and bit-perfect bypass at 0.0 dB.
-- **Now Playing, Lyrics & Mini Player:** Karaoke line fill, font/size picker (`Aa`), optional offline Japanese romaji build, touchpad swipe open/close, and always-on-top Mini Player.
+- **Now Playing, Lyrics & Mini Player:** Karaoke line fill, font/size picker (`Aa`) with **Find other lyrics online** (prefers synced lyrics) and **Find a better cover**, optional offline Japanese romaji build, touchpad swipe open/close, and always-on-top Mini Player.
+- **Spectrogram:** A scrolling spectrum-over-time under the spectrum in the Meters tab and on the Meters page.
 - **Offline by default, optional online lookup:** Asks before any single lookup (LRCLIB lyrics, MusicBrainz / Cover Art Archive covers) and supports saving in Nyq, next to music, or inside tags with audio-checksum verification and 30-day undo.
 - **Grouped Tracks & Maintenance:** `Group by album` with sticky headers, tag editor, duplicate finder, hide rules, scan diagnostics, and Memory Basic mode.
 
@@ -55,12 +57,12 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 | Platform | Version | Downloads |
 | :--- | :--- | :--- |
 | **Android (Beta)** | **[v1.0.0-beta.3](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.3)** (`versionCode 23`) | [nyq-1.0.0-beta.3-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/nyq-1.0.0-beta.3-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.3/libusb-source-bdd7079.zip) |
-| **Windows (x64)** | **[desktop-v1.1.0-hotfix1](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-hotfix1)** (build 5 hotfix) | [Nyq-1.1.0-windows-x64-bootfix.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-hotfix1/Nyq-1.1.0-windows-x64-bootfix.zip) (`7.76 MB`) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-hotfix1/SHA256SUMS.txt) |
-| **Windows (x64 + Romaji)** | **[desktop-v1.1.0-hotfix1](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-hotfix1)** (build 5 hotfix) | [Nyq-1.1.0-windows-x64-romaji-bootfix.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-hotfix1/Nyq-1.1.0-windows-x64-romaji-bootfix.zip) (`17.92 MB`) |
+| **Windows (x64)** | **[desktop-v1.1.0-build6](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-build6)** (build 6) | [Nyq-1.1.0-6-windows-x64-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-setup.exe) (`7.88 MB`) · [Nyq-1.1.0-6-windows-x64.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64.zip) (`7.77 MB`) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/SHA256SUMS.txt) |
+| **Windows (x64 + Romaji)** | **[desktop-v1.1.0-build6](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-build6)** (build 6) | [Nyq-1.1.0-6-windows-x64-romaji-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-romaji-setup.exe) (`14.81 MB`) · [Nyq-1.1.0-6-windows-x64-romaji.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-romaji.zip) (`17.92 MB`) |
 
-> **Windows 1.1.0 (build 5) installers and zips stop on "Loading your library…" and Settings will not open.** Use the hotfix zips above; they replace the `desktop-v1.1.0` downloads (installers are not republished yet).
+> **Build 6 replaces build 5 and the build 5 hotfix**, and includes the hotfix's fix for the stuck "Loading your library…" screen. Installers are available again.
 
-> **Which Windows download?** Choose the standard build (`Nyq-1.1.0-windows-x64`) for the smallest download, or the **romaji** build if you want offline Japanese lyrics romanisation (bundled IPADIC dictionary). Both are standalone builds without Nyq Link and share the same app ID and data folder, so switching keeps your library and settings.
+> **Which Windows download?** Choose the standard build (`Nyq-1.1.0-6-windows-x64`) for the smallest download, or the **romaji** build if you want offline Japanese lyrics romanisation (bundled IPADIC dictionary). Both are standalone builds without Nyq Link and share the same app ID and data folder, so switching keeps your library and settings. Use the `-setup.exe` installer, or the `.zip` for a portable copy.
 
 ## Desktop Screenshots (Windows 10/11)
 
@@ -222,7 +224,9 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 
 ### Windows
 - Requires **Windows 10 or 11 (64-bit)**.
-- **Portable zip:** Close Nyq (including the tray icon), extract `Nyq-1.1.0-windows-x64-bootfix.zip` (or `-romaji-bootfix.zip`) to a new folder and run `Nyq.exe`. Your library and settings are kept; they live in `%LOCALAPPDATA%\NyqRust`.
+- **Installer:** Close Nyq (including the tray icon) and run `Nyq-1.1.0-6-windows-x64-setup.exe` (or `-romaji-setup.exe`). It installs for your user account only and updates an earlier installed copy in place.
+- **Portable zip:** Close Nyq (including the tray icon), extract `Nyq-1.1.0-6-windows-x64.zip` (or `-romaji.zip`) to a new folder and run `Nyq.exe`.
+- Either way your library and settings are kept; they live in `%LOCALAPPDATA%\NyqRust`. **Settings > About** shows build 6.
 
 ### Android
 - Requires **Android 7.0 or later**.
@@ -257,7 +261,7 @@ Expected SHA-256 certificate fingerprint:
 
 ### Windows (PowerShell)
 ```powershell
-Get-FileHash Nyq-1.1.0-windows-x64-bootfix.zip -Algorithm SHA256
+Get-FileHash Nyq-1.1.0-6-windows-x64-setup.exe -Algorithm SHA256
 ```
 
 <!-- user: check this list -->
@@ -276,7 +280,7 @@ Other devices are untested: reports welcome.
 
 ## Docs and notices
 
-- [RELEASE-NOTES-desktop-1.1.0.md](RELEASE-NOTES-desktop-1.1.0.md) — Nyq for Windows 1.1.0 (build 5) release notes & SHA-256 hashes
+- [RELEASE-NOTES-desktop-1.1.0.md](RELEASE-NOTES-desktop-1.1.0.md) — Nyq for Windows 1.1.0 (build 6, and earlier builds) release notes & SHA-256 hashes
 - [BETA.md](BETA.md) — Beta guide, upgrade steps, and known issues
 - [CHANGELOG.md](CHANGELOG.md) — Release history
 - [NOTICE](NOTICE) — Third-party open-source licences and `libusb` notice
