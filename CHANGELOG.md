@@ -3,6 +3,31 @@ All notable changes to Nyq. Format: Keep a Changelog.
 
 ## [Unreleased]
 
+## [Windows 1.1.0 (build 6)] - 2026-12-21
+
+### Added
+- **Interface size** in **Settings > Appearance** (100%, 110%, 125%, 150%). On a 1080p or larger screen at 100% Windows scaling, 125% gives the intended layout.
+- **Find other lyrics online** and **Find a better cover** in the **Aa** menu (side panel and full-screen lyrics), even when a song already has lyrics. Only synced lyrics replace existing ones; they are saved in Nyq's own folder and your music files and `.lrc` files are never changed. Online lookups now prefer synced lyrics.
+- Scrolling spectrogram under the spectrum in the **Meters** tab and on the **Meters** page.
+- **Find ASIO driver** on the Output page opens a web search for your DAC's ASIO driver when none is installed; press **Refresh devices** after installing it.
+- Double-click or hold the format pill in the player bar to open **Output** (also in **Settings > Tips**).
+- **RAM (i)** on the Output page shows used and total memory in GB.
+
+### Changed
+- EQ, Output, Link and Settings use the full window width with the same margins as the library pages.
+- EQ and Output keep the side panel when the window is wide enough; the side panel slides open and shut when changing pages.
+- The Signal path card fits its content instead of a fixed height, stays pinned at the very top while scrolling, and the CPU, RAM and Nyq bars line up.
+- Albums (list view), Artists and Genres line up format, track and album counts, year and length in fixed columns.
+- Going back from an album, artist or genre returns to your place in the list.
+- Channel balance fills outward from the centre, so centre no longer looks half full.
+- The mini player's lyrics button uses the lyrics icon, matching Android.
+- The cover size tooltip is removed from Now Playing.
+
+### Fixed
+- Playing a large queue (such as **All songs** with thousands of tracks) no longer makes the interface lag.
+- The **Aa** menu in full-screen lyrics could not be used (items sat under the lyrics); it also ran off the left edge in the side panel.
+- The quiet-start banner icon now lines up with its text, and the CPU graph line no longer turns thick on wide windows.
+
 ## [Windows 1.1.0 (build 5 hotfix)] - 2026-12-20
 
 ### Fixed
