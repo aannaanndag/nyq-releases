@@ -1,6 +1,9 @@
 # Nyq
 
-A local-first, bit-perfect Hi-Res music player currently available for **Android** and **Windows** (macOS planned). Sends your files to a DAC untouched, plays DSD, and can upsample PCM to DSD in real time.
+Music apps that send your sound to your DAC and show you exactly what happens on the way.
+
+- **[Nyq](#nyq-player)** plays your own music files, bit-perfect or upsampled to DSD. *Android, Windows*
+- **[Nyq Halo](#nyq-halo)** sends the sound of other apps, such as a streaming app, to your DAC. *Android*
 
 ![Android 7.0+ arm64](https://img.shields.io/badge/Android-7.0%2B%20(arm64)-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Windows 10/11 x64](https://img.shields.io/badge/Windows-10%2F11%20(x64)-0078D6?style=flat-square&logo=windows&logoColor=white)
@@ -14,7 +17,9 @@ A local-first, bit-perfect Hi-Res music player currently available for **Android
   <img src="screenshots/windows/00-hero-desktop-and-android.png" alt="Nyq for Windows and Android" width="900" />
 </p>
 
-## Features
+## Nyq player
+
+A local-first hi-res music player for **Android** and **Windows** (macOS planned). It sends your files to a DAC untouched, plays DSD, and can upsample PCM to DSD in real time.
 
 ### Shared
 - **Hearing safety first:** Safe start level (−48 dB) on unconfirmed DACs without hardware volume control, per-DAC volume policies, and confirmation before full-scale native DSD or 0.0 dB.
