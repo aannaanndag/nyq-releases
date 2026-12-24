@@ -4,9 +4,9 @@ Nyq is an offline-only music player for Android 7.0 or later (**arm64 only** —
 
 ## Install
 
-1. Download `nyq-1.0.0-beta.3-release.apk` (and `SHA256SUMS.txt` if you want to verify the file).
+1. Download `nyq-1.0.0-beta.4-release.apk` (and `SHA256SUMS.txt` if you want to verify the file).
 2. Open the APK on your device and allow *Install unknown apps* for your file manager or browser if asked.
-3. For normal testing, use the **release** APK (`nyq-1.0.0-beta.3-release.apk`). It installs directly over `1.0.0-beta.2`.
+3. For normal testing, use the **release** APK (`nyq-1.0.0-beta.4-release.apk`). It installs directly over `1.0.0-beta.2` and `1.0.0-beta.3`.
 
 ## Upgrading from 1.0.0-beta.1
 
@@ -29,7 +29,7 @@ Nyq is an offline-only music player for Android 7.0 or later (**arm64 only** —
 - **Now Playing:** All three cover sizes (Settings > Appearance or pinch), portrait on phone and tablet, split screen, and floating windows. Tap the right timestamp to toggle remaining/total time.
 - **Library:** Scanning, FTS search, sorting, format badges, and rescanning after adding files.
 - **Huawei / Honor:** Background playback card in **Settings > Playback**.
-- *(Maintainer check)* **In-place debug/release swap:** Install a `1.0.0-beta.3` debug APK over the `1.0.0-beta.3` release APK (or vice versa) and confirm it updates without uninstalling and keeps the library intact.
+- *(Maintainer check)* **In-place debug/release swap:** Install a `1.0.0-beta.4` debug APK over the `1.0.0-beta.4` release APK (or vice versa) and confirm it updates without uninstalling and keeps the library intact.
 
 ## Known issues
 
@@ -40,7 +40,7 @@ Nyq is an offline-only music player for Android 7.0 or later (**arm64 only** —
 
 Open an issue on [GitHub Issues](https://github.com/aannaanndag/nyq-releases/issues/new/choose) and include:
 - Device model and Android version
-- Nyq version shown in **Settings > About** (for example `1.0.0-beta.3 (23)`)
+- Nyq version shown in **Settings > About** (for example `1.0.0-beta.4 (30)`)
 - Connected USB DAC or headphones (if any)
 - What you did, what you expected, and what happened instead
 - For audio, USB DAC, or crash issues: **Settings > About > Diagnostics for support** (copy and paste the diagnostics text)

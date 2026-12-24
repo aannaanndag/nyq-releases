@@ -3,6 +3,36 @@ All notable changes to Nyq. Format: Keep a Changelog.
 
 ## [Unreleased]
 
+## [Android 1.0.0-beta.4] - 2026-12-24
+
+### Added
+- A long file with a CUE sheet (or one embedded in the file) shows as its songs and plays gapless between them. “Text looks wrong?” in the album menu picks the sheet’s encoding. Settings > Library > Browsing can turn the splitting off; plays, favorites and playlists carry over.
+- Albums split over folders or tags like “Album (Disc 1)” and “Album (Disc 2)” show as one album with disc headings. “Split this album” in the album menu undoes it; nothing in your files changes.
+- Polarity (Ø) on Now Playing is one item: flip this song, remember it for the song, and fix a reversed wire on one side of your headphones for the output you use. The fix applies in PCM, DSD upsampling and DoP, the USB pill dot turns ochre while it is on, and the signal path shows it.
+- Settings > Help > Check my wiring: two soft sounds, you say which one sits in the middle of your head; Nyq tells you if one side is wired the wrong way and offers the fix. Your music pauses and everything is restored when you leave.
+- Diagnostics and the DAC report now show how the DAC keeps its clock (asynchronous with explicit or implicit feedback, adaptive, synchronous).
+- Settings > Output > Sound for each output: every USB DAC, wired headphones, the phone speaker and each Bluetooth device (by name) remember their own EQ, balance, mono and wiring fix; your current sound is kept on every output. One DAC can have several named headphones (hold the USB pill on Now Playing to pick); copy settings to other outputs with Undo.
+- Never played: a list of songs you have not played yet, first in the smart lists, with Shuffle.
+- Sort menus can ignore "The" and "A" (The Amber Line sits under A); sort tags still win and names are shown unchanged.
+- Playlist pictures: four covers by default, or one cover, or a photo you pick; photos stay on the device and are not in backups.
+- Settings > Backup is one column with About backups folded away; Help and Support Nyq line up in matching cards.
+- Backup can now save itself: after changes, at most once a day, Nyq keeps the newest 3, 5 or 10 copies in a folder, checks each one before keeping it, and lets you restore a copy from Settings > Backup.
+- If Nyq closes by itself, a note on Home says so and opens a crash report you can read, copy or share. Reports stay on your device, song and folder names are left out unless you add them, and after two quick crashes Nyq starts without resuming playback or opening the DAC.
+- Songs that moved to another folder are found again. Nyq offers to keep their play counts, favorites, playlists and settings (with Undo), and songs whose files are gone are hidden and kept, shown as Missing in playlists, until you forget them.
+- Launcher shortcuts: hold the Nyq icon for Continue (named after your last song), Shuffle all songs, Favorites and Search with the keyboard ready.
+- A starting guide opens once on a fresh install with no music folders: what Nyq does, picking your music folders, your DAC (with the quiet start level it will use), and a safety net with automatic backup and, on phones that stop music when the screen goes off, a way to allow it. You can open it again from Settings > Help.
+- Settings > Help is now in groups: Learn, Something sounds wrong (a step-by-step page for no sound or stuttering, built from what Nyq sees on your phone), Tell us (crash reports, report a problem, copy diagnostics) and Support Nyq (send a DAC report, share a link or the app file, star on GitHub, and a Thank you list for beta testers).
+- Select several songs at once: hold a song and choose Select, then tap more songs. Then play next, queue, add to a playlist, favorite, edit, hide or delete them together. On a keyboard, Shift-click picks a range, Ctrl+A picks all and Esc stops.
+- Search in Settings: on phones tap the magnifier at the top of Settings, on tablets use the field above the list. Type any words in any order (accents and capitals don't matter, and "loud" finds volume); results show where each setting lives, switches can be changed right in the list, and a tap takes you to the setting. It also finds Help and On Now Playing items, and suggests the word you probably meant.
+- Add lyrics in Now Playing: find them online through Nyq Link, choose an .lrc or text file, or paste them. You see the lyrics before they are saved, and they work offline afterwards. Nyq itself stays offline: Nyq Link asks lrclib.net only when you tap Find lyrics. Hold the Lyrics tab to change or remove them; your music files are not changed.
+
+### Changed
+- Crossfeed moved to Settings › Playback, and now shows what it does.
+- Nyq is built for Android 16 (API 36): every screen, sheet and dialog fits behind the status bar, navigation bar, notch and keyboard, and the native libraries use 16 KB memory pages.
+
+### Fixed
+- On phones, dragging the row of tabs moves the Now Playing sheet, like dragging the handle.
+
 ## [Windows 1.1.0 (build 6)] - 2026-12-21
 
 ### Added
