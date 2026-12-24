@@ -69,6 +69,17 @@ A separate Android app that sends the sound of **other apps**, such as a streami
   </tr>
 </table>
 
+Phone layout, dark theme:
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/halo-phone/01-home-dark.png" width="205" alt="Nyq Halo Home, phone layout, dark theme" /><br /><sub><b>Home</b></sub></td>
+    <td align="center"><img src="screenshots/halo-phone/02-apps-dark.png" width="205" alt="Nyq Halo Apps, phone layout, dark theme" /><br /><sub><b>Apps</b></sub></td>
+    <td align="center"><img src="screenshots/halo-phone/03-eq-dark.png" width="205" alt="Nyq Halo EQ, phone layout, dark theme" /><br /><sub><b>EQ</b></sub></td>
+    <td align="center"><img src="screenshots/halo-phone/04-meters-dark.png" width="205" alt="Nyq Halo Meters, phone layout, dark theme" /><br /><sub><b>Meters</b></sub></td>
+  </tr>
+</table>
+
 **Before you install:**
 
 - Requires **Android 10 or later**, an **arm64** device and a **USB DAC**.
