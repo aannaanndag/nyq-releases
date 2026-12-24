@@ -58,6 +58,17 @@ A separate Android app that sends the sound of **other apps**, such as a streami
 - **Signal path:** Shows each step from the app to the DAC and says when the sound is changed.
 - **Safe volume:** A new DAC starts at −30 dB.
 
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/halo-tablet/01-home.jpg" width="410" alt="Nyq Halo Home playing Apple Music as DSD64" /><br /><sub><b>Home (DSD64)</b></sub></td>
+    <td align="center"><img src="screenshots/halo-tablet/04-meters.jpg" width="410" alt="Nyq Halo Meters" /><br /><sub><b>Meters</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/halo-tablet/03-eq.jpg" width="410" alt="Nyq Halo parametric EQ" /><br /><sub><b>Parametric EQ</b></sub></td>
+    <td align="center"><img src="screenshots/halo-tablet/02-apps.jpg" width="410" alt="Nyq Halo Apps" /><br /><sub><b>Output &amp; EQ per app</b></sub></td>
+  </tr>
+</table>
+
 **Before you install:**
 
 - Requires **Android 10 or later**, an **arm64** device and a **USB DAC**.
