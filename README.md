@@ -7,6 +7,7 @@ A local-first, bit-perfect Hi-Res music player currently available for **Android
 ![Offline first](https://img.shields.io/badge/network-offline%20first-555555?style=flat-square)
 [![Latest Android beta](https://img.shields.io/badge/android-v1.0.0--beta.4-orange?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.4)
 [![Latest Windows release](https://img.shields.io/badge/windows-v1.1.0%20build%206-0078D6?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-build6)
+[![Latest Halo release](https://img.shields.io/badge/halo-v0.2.0-8B6530?style=flat-square)](https://github.com/aannaanndag/nyq-releases/releases/tag/halo-v0.2.0)
 [![Licence: freeware](https://img.shields.io/badge/licence-freeware-blue?style=flat-square)](LICENSE)
 
 <p align="center">
@@ -47,9 +48,30 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 - **Native DSD files (`DSF` / `DFF`) are sent untouched** as native DSD (ASIO) or DoP v1.1 when the DAC supports it — no PCM conversion and no digital volume scaling.
 - **How Nyq Halo "bit-perfect" works:** Halo is a separate capture utility, not a file player. It receives audio through Android's playback capture stream (after another app has already decoded or mixed it), not directly from a file on disk. In Halo's Bit-perfect mode, Halo skips its own EQ, DSP, and volume scaling and packs the **exact captured integer PCM samples** straight to the USB DAC without adding resampling or alteration. It does not claim to undo anything Android or the source app did before capture.
 
+## Nyq Halo
+
+A separate Android app that sends the sound of **other apps**, such as a streaming app, to your USB DAC. It works without the Nyq player.
+
+- **Four outputs:** Bit-perfect, EQ only, DSD64 and DSD128 (over DoP). DSD128 needs a DAC that takes 352.8 kHz and a fast enough device; Halo checks both.
+- **EQ for every app:** Parametric with a graph you can drag, or ten graphic sliders, with AutoEQ import and profiles per app and per headphone.
+- **Live meters:** Loudness (LUFS), true peak, delay, CPU and dropouts.
+- **Signal path:** Shows each step from the app to the DAC and says when the sound is changed.
+- **Safe volume:** A new DAC starts at −30 dB.
+
+**Before you install:**
+
+- Requires **Android 10 or later**, an **arm64** device and a **USB DAC**.
+- Android calls the capture permission screen recording or casting. Halo only uses the sound. From Android 14 on, Android asks each time you turn Halo on.
+- Some apps don't allow their sound to be captured. Halo can't hear those.
+- On Huawei and Honor devices, set the audio output in the control panel to **This device** after plugging in the DAC, or the sound can have gaps. Halo shows the steps.
+- It is an early release, mainly tested on a Huawei MatePad Pro with Apple Music.
+
+**Download:** [Nyq-Halo-0.2.0.apk](https://github.com/aannaanndag/nyq-releases/releases/download/halo-v0.2.0/Nyq-Halo-0.2.0.apk) · [Release notes](https://github.com/aannaanndag/nyq-releases/releases/tag/halo-v0.2.0)
+
 ## Privacy
 
 - **Android:** No internet permission. It collects nothing and sends nothing. Finding lyrics online needs the separate Nyq Link app, which sends the song, artist, album and length to lrclib.net only when you tap **Find lyrics**.
+- **Nyq Halo:** No internet permission. It collects nothing and sends nothing.
 - **Windows:** Offline unless you explicitly go online to find lyrics or covers (always asks first unless disabled or in a timed online window). Zero accounts and zero tracking.
 
 ## Download
@@ -57,6 +79,7 @@ Nyq reports what actually reaches your DAC, never marketing labels:
 | Platform | Version | Downloads |
 | :--- | :--- | :--- |
 | **Android (Beta)** | **[v1.0.0-beta.4](https://github.com/aannaanndag/nyq-releases/releases/tag/v1.0.0-beta.4)** (`versionCode 30`) | [nyq-1.0.0-beta.4-release.apk](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.4/nyq-1.0.0-beta.4-release.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.4/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/v1.0.0-beta.4/libusb-source-bdd7079.zip) |
+| **Nyq Halo (Android)** | **[halo-v0.2.0](https://github.com/aannaanndag/nyq-releases/releases/tag/halo-v0.2.0)** (`versionCode 17`) | [Nyq-Halo-0.2.0.apk](https://github.com/aannaanndag/nyq-releases/releases/download/halo-v0.2.0/Nyq-Halo-0.2.0.apk) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/halo-v0.2.0/SHA256SUMS.txt) · [libusb-source-bdd7079.zip](https://github.com/aannaanndag/nyq-releases/releases/download/halo-v0.2.0/libusb-source-bdd7079.zip) |
 | **Windows (x64)** | **[desktop-v1.1.0-build6](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-build6)** (build 6) | [Nyq-1.1.0-6-windows-x64-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-setup.exe) (`7.88 MB`) · [Nyq-1.1.0-6-windows-x64.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64.zip) (`7.77 MB`) · [SHA256SUMS.txt](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/SHA256SUMS.txt) |
 | **Windows (x64 + Romaji)** | **[desktop-v1.1.0-build6](https://github.com/aannaanndag/nyq-releases/releases/tag/desktop-v1.1.0-build6)** (build 6) | [Nyq-1.1.0-6-windows-x64-romaji-setup.exe](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-romaji-setup.exe) (`14.81 MB`) · [Nyq-1.1.0-6-windows-x64-romaji.zip](https://github.com/aannaanndag/nyq-releases/releases/download/desktop-v1.1.0-build6/Nyq-1.1.0-6-windows-x64-romaji.zip) (`17.92 MB`) |
 

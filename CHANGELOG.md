@@ -3,6 +3,17 @@ All notable changes to Nyq. Format: Keep a Changelog.
 
 ## [Unreleased]
 
+## [Nyq Halo 0.2.0] - 2026-12-25
+
+First public release of Nyq Halo, a separate Android app that sends the sound of other apps to a USB DAC.
+
+### Added
+- Bit-perfect, EQ only, DSD64 and DSD128 outputs.
+- Parametric and graphic EQ, with profiles per app and per headphone.
+- Live loudness, true peak, delay, CPU and dropouts.
+- Layouts for phones and tablets, upright and lying down.
+- A warning when the captured sound has gaps, with the steps to stop them.
+
 ## [Android 1.0.0-beta.4] - 2026-12-24
 
 ### Added
